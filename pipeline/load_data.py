@@ -1,8 +1,6 @@
-# Step 1: read all the JSON files saved by the collector.
-
+#read all the JSON files saved by the collector.
 import glob
 import json
-
 
 def read_json_files(pattern):
     records = []
@@ -13,7 +11,6 @@ def read_json_files(pattern):
         if record["response"].get("status") == "success":
             records.append(record)
     return records
-
 
 def load_all(data_folder="data"):
     live = read_json_files(data_folder + "/live/*/*.json")

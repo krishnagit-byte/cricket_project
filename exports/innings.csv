@@ -27,6 +27,8 @@ match_id,innings_no,innings_label,runs,wickets,overs,source,balls,batting_team,a
 77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,153,10,19.2,scorecard,116,Bhutan,True
 7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,182,3,20.0,scorecard,120,Bahrain,False
 7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,166,10,19.4,scorecard,118,Maldives,True
+84ede10e-a5b7-4705-826c-230db6988f63,1,Tamil Nadu Inning 1,422,6,50.0,scorecard,300,Tamil Nadu,False
+84ede10e-a5b7-4705-826c-230db6988f63,2,Bihar Inning 1,418,8,50.0,scorecard,300,Bihar,False
 8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,242,10,49.0,scorecard,294,Himachal Pradesh,True
 8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",244,5,43.0,scorecard,258,Chandigarh,False
 8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,192,10,42.5,scorecard,257,Haryana,True
@@ -47,5 +49,10 @@ e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,283,10,50.0,scorecard,
 e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,279,8,50.0,scorecard,300,Haryana,False
 eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,355,7,50.0,scorecard,300,Bengal,False
 eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,348,8,49.0,scorecard,294,Karnataka,False
-84ede10e-a5b7-4705-826c-230db6988f63,1,Tamil Nadu Inning 1,422,6,50.0,live snapshot,300,Tamil Nadu,False
-84ede10e-a5b7-4705-826c-230db6988f63,2,Bihar Inning 1,418,8,50.0,live snapshot,300,Bihar,False
+5af4be56-eabb-4ba7-9eaa-a59822b77002,1,Maldives Inning 1,138,9,20.0,live snapshot,120,Maldives,False
+5af4be56-eabb-4ba7-9eaa-a59822b77002,2,Bhutan Inning 1,141,5,19.3,live snapshot,117,Bhutan,False
+95b52ae0-b651-459e-80cf-f822fa95841a,1,bahrain Inning 1,180,4,20.0,live snapshot,120,Bahrain,False
+d6246e6f-b0b1-4608-a6a8-931ece30f40d,1,philippines Inning 1,121,7,20.0,live snapshot,120,Philippines,False
+d6246e6f-b0b1-4608-a6a8-931ece30f40d,2,"Thailand,Philippines Inning 1",122,5,17.3,live snapshot,105,Thailand,False
+ff71389b-754e-423d-a47b-ac9b25a863f3,1,Singapore Inning 1,163,9,20.0,live snapshot,120,Singapore,False
+ff71389b-754e-423d-a47b-ac9b25a863f3,2,Thailand Inning 1,161,7,20.0,live snapshot,120,Thailand,False

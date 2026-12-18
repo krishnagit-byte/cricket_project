@@ -1,31 +1,27 @@
 # Collects cricket data from the cricketdata.org API and saves it as JSON files.
-#
-# Run once:              python collector/collect.py
-# Keep running (hours):  python collector/collect.py --loop
-
 import json
 import os
 import sys
 import time
 from datetime import datetime, timezone
-
 import requests
 from dotenv import load_dotenv
 
+# api key is stored
 load_dotenv()
 API_KEY = os.getenv("API_KEY")
 API_URL = "https://api.cricapi.com/v1"
 DATA_FOLDER = "data"
 
-
+#send a request to the api,returns the status and data.
 def call_api(endpoint, params):
     params["apikey"] = API_KEY
     response = requests.get(API_URL + "/" + endpoint, params=params, timeout=30)
     data = response.json()
-    data.pop("apikey", None)  # don't save the key
+    data.pop("apikey", None)
     return response.status_code, data
 
-
+#save api ans into json file 
 def save_json(folder, file_name, endpoint, status_code, data):
     now = datetime.now(timezone.utc)
     record = {
@@ -96,3 +92,5 @@ if __name__ == "__main__":
             minutes = 5 if live_t20 > 0 else 15
             print("  next check in", minutes, "minutes\n")
             time.sleep(minutes * 60)
+# Run once:python collector/collect.py
+# Keep running (hours):  python collector/collect.py --loop

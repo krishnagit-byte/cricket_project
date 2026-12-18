@@ -1,23 +1,16 @@
-# Step 3: clean the tables. Every step is written to cleaning_log.
-
+#clean the tables.
 import pandas as pd
-
 cleaning_log = []
 MAX_OVERS = {"t20": 20, "odi": 50}
-
-
 def log(table, step, before, after):
     cleaning_log.append({"table": table, "step": step, "rows_before": before,
                          "rows_after": after, "rows_removed": before - after})
 
-
 def tidy_text(column):
-    # remove spaces at the start/end and double spaces in the middle
     return column.astype("string").str.strip().str.replace(r"\s+", " ", regex=True)
 
-
 def overs_to_balls(overs):
-    # 12.3 overs = 12 * 6 + 3 = 75 balls. Something like 12.7 is impossible -> None
+    # 12.3 overs = 12 * 6 + 3 = 75 balls.
     if pd.isna(overs):
         return None
     full_overs = int(overs)
@@ -25,10 +18,8 @@ def overs_to_balls(overs):
     if extra_balls > 5:
         return None
     return full_overs * 6 + extra_balls
-
-
 def official_name(name, team1, team2):
-    # 'bahrain' -> 'Bahrain' (use the spelling from the match's team list)
+    # 'bahrain' -> 'Bahrain' spelling from the match
     for team in [team1, team2]:
         if pd.notna(name) and pd.notna(team) and str(name).lower() == str(team).lower():
             return team
@@ -53,7 +44,6 @@ def clean_matches(matches):
     matches["toss_winner"] = matches.apply(lambda r: official_name(r["toss_winner"], r["team1"], r["team2"]), axis=1)
     matches["winner"] = matches.apply(lambda r: official_name(r["winner"], r["team1"], r["team2"]), axis=1)
     return matches
-
 
 def add_batting_team(table, matches):
     # The API labels are messy: 'bahrain Inning 1', 'Bhutan,Bahrain Inning 1'.
@@ -107,7 +97,6 @@ def clean_snapshots(snapshots, matches):
     snapshots = add_batting_team(snapshots.reset_index(drop=True), matches)
     return snapshots
 
-
 def make_innings(scorecard_innings, snapshots, matches):
     # final score of each innings: from the scorecard, or the last snapshot of a finished innings
     finished = snapshots[snapshots["innings_finished"] == True]
@@ -132,8 +121,6 @@ def make_innings(scorecard_innings, snapshots, matches):
     innings = add_batting_team(innings.reset_index(drop=True), matches)
     innings["all_out"] = innings["wickets"] == 10
     return innings
-
-
 def clean_players(table, name_col, table_name, matches):
     if table.empty:
         return table

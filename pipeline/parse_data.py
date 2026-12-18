@@ -1,8 +1,5 @@
-# Step 2: turn the JSON into tables (pandas DataFrames).
-
+# turn the JSON into tables.
 import pandas as pd
-
-
 def match_info(match, collected_at):
     teams = match.get("teams", []) + [None, None]
     return {

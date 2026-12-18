@@ -1,8 +1,7 @@
-# Step 4: save the clean tables in a SQLite database (and as CSV files).
+#save the clean tables in a SQLite database.
 
 import os
 import sqlite3
-
 # columns that make each row unique: the database refuses duplicates
 UNIQUE_KEYS = {
     "matches": "match_id",
@@ -11,7 +10,6 @@ UNIQUE_KEYS = {
     "batting": "match_id, innings_no, batter",
     "bowling": "match_id, innings_no, bowler",
 }
-
 
 def save_tables(tables, db_path="database/cricket.db", csv_folder="exports"):
     os.makedirs(os.path.dirname(db_path), exist_ok=True)

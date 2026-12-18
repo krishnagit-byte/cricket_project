@@ -1,0 +1,16 @@
+{
+  "collected_at": "2026-12-18T10:01:26+00:00",
+  "timestamp": 1797588086040,
+  "endpoint": "currentMatches",
+  "http_status": 200,
+  "response": {
+    "info": {
+      "hitsToday": 109,
+      "hitsUsed": 1,
+      "hitsLimit": 100,
+      "credits": 0
+    },
+    "status": "failure",
+    "reason": "hits today exceeded hits limit"
+  }
+}
