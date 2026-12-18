@@ -1,31 +1,6 @@
-## Results
-
-- 13 live JSON files and 24 scorecards collected from the API
-- All quality checks passed
-- Database: 25 matches, 50 innings, 50 live snapshots, 432 batting rows, 293 bowling rows
-- T20 was live during collection, so the live score timeline only contains final scores
-
- cricketdata.org API
-         │  every 5-15 minutes
-         ▼
- collector/collect.py ──► data/live/<date>/currentMatches_<time>.json
-                      └─► data/scorecards/<match_id>.json
-                                   │
-                                   ▼
- run_pipeline.py
-   1. load_data.py     read all JSON files
-   2. parse_data.py    turn JSON into tables
-   3. clean_data.py    fix problems, log every change
-   4. checks           stop if the data is not valid
-   5. save_to_db.py ──► database/cricket.db  +  exports/*.csv
-                                   │
-                                   ▼
- notebooks/explore_data.ipynb      SQL queries and charts
-
-
-
-
-#
+<<<<<<< HEAD
+======
+>>>>>>> 91feba4f7a25632c17d404af70c490dbfb6f4aef
 
 # Cricket Data Pipeline
 
@@ -70,3 +45,28 @@ From 13 live files and 24 scorecards, the database has 25 matches, 50 innings, 4
 - The free API only allows 100 calls a day.
 - No ball-by-ball data on the free plan.
 - No T20 was live while I was collecting, so there is no live score timeline yet.
+
+<<<<<<< HEAD
+
+## Results
+
+- 13 live JSON files and 24 scorecards collected from the API
+- All quality checks passed
+- Database: 25 matches, 50 innings, 50 live snapshots, 432 batting rows, 293 bowling rows
+- T20 was live during collection, so the live score timeline only contains final scores
+<<<<<<< HEAD
+
+
+# links
+
+https://youtu.be/9N6a-VLBa2I
+
+python-gis-tutorials.readthedocs.io
+
+https://www.youtube.com/watch?v=bDhvCp3_lYw
+
+https://www.freecodecamp.org/news/using-sqlite-databases-with-python/
+
+https://dev.to/moubarakmohame4/building-an-etl-pipeline-with-python-using-coingecko-api-7oc
+
+https://towardsdatascience.com/building-etl-pipelines-for-beginners-17c3492d29d2
