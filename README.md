@@ -21,3 +21,9 @@
                                    │
                                    ▼
  notebooks/explore_data.ipynb      SQL queries and charts
+
+
+
+
+ read me
+ 
