@@ -1,0 +1,869 @@
+{
+  "collected_at": "2026-12-18T00:39:27+00:00",
+  "timestamp": 1797554367925,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "e3b7108b-ba09-4b1b-879a-68ee5365c2fc",
+      "name": "Haryana vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Hyderabad won by 4 runs",
+      "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Haryana",
+        "Hyderabad"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana",
+          "shortname": "HAR",
+          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
+        },
+        {
+          "name": "Hyderabad",
+          "shortname": "HYD",
+          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 283,
+          "w": 10,
+          "o": 50,
+          "inning": "Hyderabad Inning 1"
+        },
+        {
+          "r": 279,
+          "w": 8,
+          "o": 50,
+          "inning": "Haryana Inning 1"
+        }
+      ],
+      "tossWinner": "haryana",
+      "tossChoice": "bowl",
+      "matchWinner": "Hyderabad",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "477b04a1-db2d-4c85-85e0-6879f8e8c08e",
+                "name": "Abhirath Reddy",
+                "cricbuzz_id": "22526"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "catcher": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "dismissal-text": "c Kanishk Chouhan b Anshul Kamboj",
+              "r": 10,
+              "b": 16,
+              "4s": 0,
+              "6s": 1,
+              "sr": 62.5
+            },
+            {
+              "batsman": {
+                "id": "4e179607-cbc4-4c0d-a980-0eb6df3b4ecb",
+                "name": "Patkuri Nitish Reddy",
+                "cricbuzz_id": "1464774"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "3cf4bfc5-864d-4e42-b821-0bee29105210",
+                "name": "Sumit Kumar",
+                "cricbuzz_id": "14650"
+              },
+              "catcher": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "dismissal-text": "c Rahul Tewatia b Sumit Kumar",
+              "r": 4,
+              "b": 15,
+              "4s": 0,
+              "6s": 0,
+              "sr": 26.67
+            },
+            {
+              "batsman": {
+                "id": "aefd9074-da5a-408d-94f1-3be0e79d3b82",
+                "name": "Tilak Varma",
+                "cricbuzz_id": "14504"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "catcher": {
+                "id": "8fb96ff9-bb95-4ce4-98d2-c46487af1851",
+                "name": "Parth Vats",
+                "cricbuzz_id": "1449185"
+              },
+              "dismissal-text": "c Parth Vats b Anshul Kamboj",
+              "r": 51,
+              "b": 70,
+              "4s": 1,
+              "6s": 0,
+              "sr": 72.86
+            },
+            {
+              "batsman": {
+                "id": "4b426879-baed-4c00-b699-a9fffc048913",
+                "name": "Kodimela Himateja",
+                "cricbuzz_id": "1431953"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "ae1ea69c-2225-4c8a-b80a-20a391e08075",
+                "name": "Ganesh Suthar",
+                "cricbuzz_id": "1486102"
+              },
+              "dismissal-text": "c (sub)Lakshya Dalal b Ganesh Suthar",
+              "r": 135,
+              "b": 129,
+              "4s": 14,
+              "6s": 7,
+              "sr": 104.65
+            },
+            {
+              "batsman": {
+                "id": "750d51bc-bb2f-4854-b037-dfa89d5178b8",
+                "name": "Rahul Buddhi",
+                "cricbuzz_id": "16584"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "0d704a13-518a-40a7-bb93-0fc0d92af9e2",
+                "name": "Yuzvendra Chahal",
+                "cricbuzz_id": "7910"
+              },
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal-text": "c Yashvardhan Dalal b Yuzvendra Chahal",
+              "r": 30,
+              "b": 30,
+              "4s": 2,
+              "6s": 0,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "bffec574-6915-4c0f-9176-9e0ccfddecc0",
+                "name": "Rahul Radesh",
+                "cricbuzz_id": "39195"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "0d704a13-518a-40a7-bb93-0fc0d92af9e2",
+                "name": "Yuzvendra Chahal",
+                "cricbuzz_id": "7910"
+              },
+              "catcher": {
+                "id": "8fb96ff9-bb95-4ce4-98d2-c46487af1851",
+                "name": "Parth Vats",
+                "cricbuzz_id": "1449185"
+              },
+              "dismissal-text": "c Parth Vats b Yuzvendra Chahal",
+              "r": 14,
+              "b": 15,
+              "4s": 1,
+              "6s": 0,
+              "sr": 93.33
+            },
+            {
+              "batsman": {
+                "id": "de2dbd26-c997-401e-99b0-4d6bfa5312bd",
+                "name": "Telukupalli Ravi Teja",
+                "cricbuzz_id": "12309"
+              },
+              "dismissal": "runout",
+              "bowler": {
+                "id": "5063dd3e-e0b1-4ff9-bca6-34171c01972c",
+                "name": "Ankit Kumar",
+                "cricbuzz_id": "1455599"
+              },
+              "catcher": {
+                "id": "5063dd3e-e0b1-4ff9-bca6-34171c01972c",
+                "name": "Ankit Kumar",
+                "cricbuzz_id": "1455599"
+              },
+              "dismissal-text": "run out (Ankit Kumar)",
+              "r": 1,
+              "b": 1,
+              "4s": 0,
+              "6s": 0,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal-text": "c Yashvardhan Dalal b Anshul Kamboj",
+              "r": 1,
+              "b": 2,
+              "4s": 0,
+              "6s": 0,
+              "sr": 50
+            },
+            {
+              "batsman": {
+                "id": "29bae5c0-8fb0-4cee-811a-7e99d68a59cb",
+                "name": "Anikethreddy",
+                "cricbuzz_id": "17145"
+              },
+              "dismissal-text": "not out",
+              "r": 13,
+              "b": 12,
+              "4s": 0,
+              "6s": 1,
+              "sr": 108.33
+            },
+            {
+              "batsman": {
+                "id": "5c3b886e-0dd4-485d-becb-31b9b416d882",
+                "name": "Nitin Sai Yadav",
+                "cricbuzz_id": "52362"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal-text": "c Yashvardhan Dalal b Anshul Kamboj",
+              "r": 1,
+              "b": 3,
+              "4s": 0,
+              "6s": 0,
+              "sr": 33.33
+            },
+            {
+              "batsman": {
+                "id": "4105fcb9-13f5-47f6-8992-39906bf4d586",
+                "name": "Chinntla Rakshan Readdi",
+                "cricbuzz_id": "21581"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal-text": "c Yashvardhan Dalal b Anshul Kamboj",
+              "r": 10,
+              "b": 8,
+              "4s": 2,
+              "6s": 0,
+              "sr": 125
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 58,
+              "w": 5,
+              "nb": 0,
+              "wd": 5,
+              "eco": 5.8
+            },
+            {
+              "bowler": {
+                "id": "3cf4bfc5-864d-4e42-b821-0bee29105210",
+                "name": "Sumit Kumar",
+                "cricbuzz_id": "14650"
+              },
+              "o": 8,
+              "m": 1,
+              "r": 38,
+              "w": 1,
+              "nb": 0,
+              "wd": 2,
+              "eco": 4.8
+            },
+            {
+              "bowler": {
+                "id": "ae1ea69c-2225-4c8a-b80a-20a391e08075",
+                "name": "Ganesh Suthar",
+                "cricbuzz_id": "1486102"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 58,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.8
+            },
+            {
+              "bowler": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 35,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.5
+            },
+            {
+              "bowler": {
+                "id": "0d704a13-518a-40a7-bb93-0fc0d92af9e2",
+                "name": "Yuzvendra Chahal",
+                "cricbuzz_id": "7910"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 76,
+              "w": 2,
+              "nb": 1,
+              "wd": 0,
+              "eco": 7.6
+            },
+            {
+              "bowler": {
+                "id": "5063dd3e-e0b1-4ff9-bca6-34171c01972c",
+                "name": "Ankit Kumar",
+                "cricbuzz_id": "1455599"
+              },
+              "o": 2,
+              "m": 0,
+              "r": 13,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.5
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "8fb96ff9-bb95-4ce4-98d2-c46487af1851",
+                "name": "Parth Vats",
+                "cricbuzz_id": "1449185"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 4,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "5063dd3e-e0b1-4ff9-bca6-34171c01972c",
+                "name": "Ankit Kumar",
+                "cricbuzz_id": "1455599"
+              },
+              "stumped": 0,
+              "runout": 1,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Hyderabad Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "catcher": {
+                "id": "bffec574-6915-4c0f-9176-9e0ccfddecc0",
+                "name": "Rahul Radesh",
+                "cricbuzz_id": "39195"
+              },
+              "dismissal-text": "c Rahul Radesh b Ajay Dev Goud",
+              "r": 11,
+              "b": 16,
+              "4s": 1,
+              "6s": 0,
+              "sr": 68.75
+            },
+            {
+              "batsman": {
+                "id": "1af0f90d-55b4-4130-a380-86dc03010838",
+                "name": "Himanshu Rana",
+                "cricbuzz_id": "12944"
+              },
+              "dismissal": "cb",
+              "bowler": {
+                "id": "29bae5c0-8fb0-4cee-811a-7e99d68a59cb",
+                "name": "Anikethreddy",
+                "cricbuzz_id": "17145"
+              },
+              "dismissal-text": "c and b Anikethreddy",
+              "r": 113,
+              "b": 117,
+              "4s": 15,
+              "6s": 0,
+              "sr": 96.58
+            },
+            {
+              "batsman": {
+                "id": "5063dd3e-e0b1-4ff9-bca6-34171c01972c",
+                "name": "Ankit Kumar",
+                "cricbuzz_id": "1455599"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "29bae5c0-8fb0-4cee-811a-7e99d68a59cb",
+                "name": "Anikethreddy",
+                "cricbuzz_id": "17145"
+              },
+              "catcher": {
+                "id": "bffec574-6915-4c0f-9176-9e0ccfddecc0",
+                "name": "Rahul Radesh",
+                "cricbuzz_id": "39195"
+              },
+              "dismissal-text": "c Rahul Radesh b Anikethreddy",
+              "r": 52,
+              "b": 58,
+              "4s": 6,
+              "6s": 1,
+              "sr": 89.66
+            },
+            {
+              "batsman": {
+                "id": "3a51a030-8cac-42c7-8a47-e32fd1bcedd4",
+                "name": "Nishant Sindhu",
+                "cricbuzz_id": "22576"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "4b426879-baed-4c00-b699-a9fffc048913",
+                "name": "Kodimela Himateja",
+                "cricbuzz_id": "1431953"
+              },
+              "catcher": {
+                "id": "4e179607-cbc4-4c0d-a980-0eb6df3b4ecb",
+                "name": "Patkuri Nitish Reddy",
+                "cricbuzz_id": "1464774"
+              },
+              "dismissal-text": "c Patkuri Nitish Reddy b Kodimela Himateja",
+              "r": 38,
+              "b": 51,
+              "4s": 4,
+              "6s": 0,
+              "sr": 74.51
+            },
+            {
+              "batsman": {
+                "id": "8fb96ff9-bb95-4ce4-98d2-c46487af1851",
+                "name": "Parth Vats",
+                "cricbuzz_id": "1449185"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "5c3b886e-0dd4-485d-becb-31b9b416d882",
+                "name": "Nitin Sai Yadav",
+                "cricbuzz_id": "52362"
+              },
+              "catcher": {
+                "id": "bffec574-6915-4c0f-9176-9e0ccfddecc0",
+                "name": "Rahul Radesh",
+                "cricbuzz_id": "39195"
+              },
+              "dismissal-text": "c Rahul Radesh b Nitin Sai Yadav",
+              "r": 9,
+              "b": 14,
+              "4s": 1,
+              "6s": 0,
+              "sr": 64.29
+            },
+            {
+              "batsman": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "dismissal-text": "not out",
+              "r": 27,
+              "b": 21,
+              "4s": 1,
+              "6s": 1,
+              "sr": 128.57
+            },
+            {
+              "batsman": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "catcher": {
+                "id": "29bae5c0-8fb0-4cee-811a-7e99d68a59cb",
+                "name": "Anikethreddy",
+                "cricbuzz_id": "17145"
+              },
+              "dismissal-text": "c Anikethreddy b Ajay Dev Goud",
+              "r": 13,
+              "b": 8,
+              "4s": 1,
+              "6s": 1,
+              "sr": 162.5
+            },
+            {
+              "batsman": {
+                "id": "3cf4bfc5-864d-4e42-b821-0bee29105210",
+                "name": "Sumit Kumar",
+                "cricbuzz_id": "14650"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "catcher": {
+                "id": "4b426879-baed-4c00-b699-a9fffc048913",
+                "name": "Kodimela Himateja",
+                "cricbuzz_id": "1431953"
+              },
+              "dismissal-text": "c Kodimela Himateja b Ajay Dev Goud",
+              "r": 6,
+              "b": 7,
+              "4s": 1,
+              "6s": 0,
+              "sr": 85.71
+            },
+            {
+              "batsman": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "de2dbd26-c997-401e-99b0-4d6bfa5312bd",
+                "name": "Telukupalli Ravi Teja",
+                "cricbuzz_id": "12309"
+              },
+              "catcher": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "dismissal-text": "c Ajay Dev Goud b T Ravi Teja",
+              "r": 3,
+              "b": 5,
+              "4s": 0,
+              "6s": 0,
+              "sr": 60
+            },
+            {
+              "batsman": {
+                "id": "ae1ea69c-2225-4c8a-b80a-20a391e08075",
+                "name": "Ganesh Suthar",
+                "cricbuzz_id": "1486102"
+              },
+              "dismissal-text": "not out",
+              "r": 1,
+              "b": 3,
+              "4s": 0,
+              "6s": 0,
+              "sr": 33.33
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "4105fcb9-13f5-47f6-8992-39906bf4d586",
+                "name": "Chinntla Rakshan Readdi",
+                "cricbuzz_id": "21581"
+              },
+              "o": 10,
+              "m": 2,
+              "r": 59,
+              "w": 0,
+              "nb": 0,
+              "wd": 3,
+              "eco": 5.9
+            },
+            {
+              "bowler": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 57,
+              "w": 3,
+              "nb": 0,
+              "wd": 2,
+              "eco": 5.7
+            },
+            {
+              "bowler": {
+                "id": "de2dbd26-c997-401e-99b0-4d6bfa5312bd",
+                "name": "Telukupalli Ravi Teja",
+                "cricbuzz_id": "12309"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 24,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.8
+            },
+            {
+              "bowler": {
+                "id": "29bae5c0-8fb0-4cee-811a-7e99d68a59cb",
+                "name": "Anikethreddy",
+                "cricbuzz_id": "17145"
+              },
+              "o": 10,
+              "m": 1,
+              "r": 48,
+              "w": 2,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.8
+            },
+            {
+              "bowler": {
+                "id": "5c3b886e-0dd4-485d-becb-31b9b416d882",
+                "name": "Nitin Sai Yadav",
+                "cricbuzz_id": "52362"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 50,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 5
+            },
+            {
+              "bowler": {
+                "id": "aefd9074-da5a-408d-94f1-3be0e79d3b82",
+                "name": "Tilak Varma",
+                "cricbuzz_id": "14504"
+              },
+              "o": 2,
+              "m": 0,
+              "r": 15,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 7.5
+            },
+            {
+              "bowler": {
+                "id": "4b426879-baed-4c00-b699-a9fffc048913",
+                "name": "Kodimela Himateja",
+                "cricbuzz_id": "1431953"
+              },
+              "o": 3,
+              "m": 0,
+              "r": 26,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 8.7
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "bffec574-6915-4c0f-9176-9e0ccfddecc0",
+                "name": "Rahul Radesh",
+                "cricbuzz_id": "39195"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 3,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "4e179607-cbc4-4c0d-a980-0eb6df3b4ecb",
+                "name": "Patkuri Nitish Reddy",
+                "cricbuzz_id": "1464774"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "29bae5c0-8fb0-4cee-811a-7e99d68a59cb",
+                "name": "Anikethreddy",
+                "cricbuzz_id": "17145"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 1,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "4b426879-baed-4c00-b699-a9fffc048913",
+                "name": "Kodimela Himateja",
+                "cricbuzz_id": "1431953"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "2a034d5c-9fba-4ede-9ae2-7a71625194b1",
+                "name": "Ajay Dev Goud",
+                "cricbuzz_id": "13939"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Haryana Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 53,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 10,
+      "queryTime": 24.7119,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

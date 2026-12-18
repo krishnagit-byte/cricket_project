@@ -1,0 +1,735 @@
+{
+  "collected_at": "2026-12-17T21:59:49+00:00",
+  "timestamp": 1797544789919,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "8ba315ad-7ff4-4a17-9386-c00f5e82508b",
+      "name": "Haryana vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Jharkhand won by 6 wkts",
+      "venue": "KSCA Cricket (3) Ground, Alur",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Haryana",
+        "Jharkhand"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana",
+          "shortname": "HAR",
+          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
+        },
+        {
+          "name": "Jharkhand",
+          "shortname": "JHKD",
+          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 192,
+          "w": 10,
+          "o": 42.5,
+          "inning": "Haryana Inning 1"
+        },
+        {
+          "r": 194,
+          "w": 4,
+          "o": 38.3,
+          "inning": "Jharkhand Inning 1"
+        }
+      ],
+      "tossWinner": "jharkhand",
+      "tossChoice": "bowl",
+      "matchWinner": "Jharkhand",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "7ee0dcfc-07a5-47c8-8380-a554468e4920",
+                "name": "Shubham Kumar Singh",
+                "cricbuzz_id": "15525"
+              },
+              "catcher": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "dismissal-text": "c Kumar Kushagra b Shubham Kumar Singh",
+              "r": 22,
+              "b": 35,
+              "4s": 4,
+              "6s": 0,
+              "sr": 62.86
+            },
+            {
+              "batsman": {
+                "id": "1af0f90d-55b4-4130-a380-86dc03010838",
+                "name": "Himanshu Rana",
+                "cricbuzz_id": "12944"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "7ee0dcfc-07a5-47c8-8380-a554468e4920",
+                "name": "Shubham Kumar Singh",
+                "cricbuzz_id": "15525"
+              },
+              "catcher": {
+                "id": "a2a9d238-e1ab-45e8-b406-7698d38f9fdb",
+                "name": "Harsh Raj Harendrakumar",
+                "cricbuzz_id": "1486284"
+              },
+              "dismissal-text": "c Harsh Raj b Shubham Kumar Singh",
+              "r": 4,
+              "b": 11,
+              "4s": 0,
+              "6s": 0,
+              "sr": 36.36
+            },
+            {
+              "batsman": {
+                "id": "5063dd3e-e0b1-4ff9-bca6-34171c01972c",
+                "name": "Ankit Kumar",
+                "cricbuzz_id": "1455599"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "78e761b8-9e7b-4b6e-a804-cc1a9e283bf0",
+                "name": "Utkarsh Singh",
+                "cricbuzz_id": "12630"
+              },
+              "catcher": {
+                "id": "a2a9d238-e1ab-45e8-b406-7698d38f9fdb",
+                "name": "Harsh Raj Harendrakumar",
+                "cricbuzz_id": "1486284"
+              },
+              "dismissal-text": "c Harsh Raj b Utkarsh Singh",
+              "r": 27,
+              "b": 45,
+              "4s": 2,
+              "6s": 0,
+              "sr": 60
+            },
+            {
+              "batsman": {
+                "id": "3a51a030-8cac-42c7-8a47-e32fd1bcedd4",
+                "name": "Nishant Sindhu",
+                "cricbuzz_id": "22576"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a2a9d238-e1ab-45e8-b406-7698d38f9fdb",
+                "name": "Harsh Raj Harendrakumar",
+                "cricbuzz_id": "1486284"
+              },
+              "catcher": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "dismissal-text": "c Kumar Kushagra b Harsh Raj",
+              "r": 7,
+              "b": 17,
+              "4s": 1,
+              "6s": 0,
+              "sr": 41.18
+            },
+            {
+              "batsman": {
+                "id": "8fb96ff9-bb95-4ce4-98d2-c46487af1851",
+                "name": "Parth Vats",
+                "cricbuzz_id": "1449185"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "fd2ee2dd-5051-4ced-baac-4c5a14253c6f",
+                "name": "Sushant Mishra",
+                "cricbuzz_id": "14706"
+              },
+              "catcher": {
+                "id": "e870bb93-e08d-4b22-9e21-87e69f247184",
+                "name": "Shikhar Mohan",
+                "cricbuzz_id": "1463383"
+              },
+              "dismissal-text": "c Shikhar Mohan b Sushant Mishra",
+              "r": 39,
+              "b": 55,
+              "4s": 3,
+              "6s": 1,
+              "sr": 70.91
+            },
+            {
+              "batsman": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "dismissal-text": "not out",
+              "r": 64,
+              "b": 62,
+              "4s": 2,
+              "6s": 4,
+              "sr": 103.23
+            },
+            {
+              "batsman": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a2a9d238-e1ab-45e8-b406-7698d38f9fdb",
+                "name": "Harsh Raj Harendrakumar",
+                "cricbuzz_id": "1486284"
+              },
+              "catcher": {
+                "id": "d6ae1c72-a304-4108-856d-49196887c07d",
+                "name": "Shubh Sharma",
+                "cricbuzz_id": "1467788"
+              },
+              "dismissal-text": "c Shubh Sharma b Harsh Raj",
+              "r": 2,
+              "b": 7,
+              "4s": 0,
+              "6s": 0,
+              "sr": 28.57
+            },
+            {
+              "batsman": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "fd2ee2dd-5051-4ced-baac-4c5a14253c6f",
+                "name": "Sushant Mishra",
+                "cricbuzz_id": "14706"
+              },
+              "catcher": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "dismissal-text": "c Kumar Kushagra b Sushant Mishra",
+              "r": 1,
+              "b": 2,
+              "4s": 0,
+              "6s": 0,
+              "sr": 50
+            },
+            {
+              "batsman": {
+                "id": "61951cc0-f573-4638-ab85-17e0ec045422",
+                "name": "Sumit Kumar",
+                "cricbuzz_id": "10305"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "fd2ee2dd-5051-4ced-baac-4c5a14253c6f",
+                "name": "Sushant Mishra",
+                "cricbuzz_id": "14706"
+              },
+              "catcher": {
+                "id": "78e761b8-9e7b-4b6e-a804-cc1a9e283bf0",
+                "name": "Utkarsh Singh",
+                "cricbuzz_id": "12630"
+              },
+              "dismissal-text": "c Utkarsh Singh b Sushant Mishra",
+              "r": 3,
+              "b": 8,
+              "4s": 0,
+              "6s": 0,
+              "sr": 37.5
+            },
+            {
+              "batsman": {
+                "id": "ae1ea69c-2225-4c8a-b80a-20a391e08075",
+                "name": "Ganesh Suthar",
+                "cricbuzz_id": "1486102"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "7ee0dcfc-07a5-47c8-8380-a554468e4920",
+                "name": "Shubham Kumar Singh",
+                "cricbuzz_id": "15525"
+              },
+              "catcher": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "dismissal-text": "c Kumar Kushagra b Shubham Kumar Singh",
+              "r": 9,
+              "b": 10,
+              "4s": 2,
+              "6s": 0,
+              "sr": 90
+            },
+            {
+              "batsman": {
+                "id": "0d704a13-518a-40a7-bb93-0fc0d92af9e2",
+                "name": "Yuzvendra Chahal",
+                "cricbuzz_id": "7910"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "fd2ee2dd-5051-4ced-baac-4c5a14253c6f",
+                "name": "Sushant Mishra",
+                "cricbuzz_id": "14706"
+              },
+              "catcher": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "dismissal-text": "c Kumar Kushagra b Sushant Mishra",
+              "r": 0,
+              "b": 5,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "fd2ee2dd-5051-4ced-baac-4c5a14253c6f",
+                "name": "Sushant Mishra",
+                "cricbuzz_id": "14706"
+              },
+              "o": 7.5,
+              "m": 1,
+              "r": 30,
+              "w": 4,
+              "nb": 0,
+              "wd": 1,
+              "eco": 3.8
+            },
+            {
+              "bowler": {
+                "id": "7ee0dcfc-07a5-47c8-8380-a554468e4920",
+                "name": "Shubham Kumar Singh",
+                "cricbuzz_id": "15525"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 32,
+              "w": 3,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.6
+            },
+            {
+              "bowler": {
+                "id": "a2a9d238-e1ab-45e8-b406-7698d38f9fdb",
+                "name": "Harsh Raj Harendrakumar",
+                "cricbuzz_id": "1486284"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 40,
+              "w": 2,
+              "nb": 0,
+              "wd": 3,
+              "eco": 4.4
+            },
+            {
+              "bowler": {
+                "id": "d6ae1c72-a304-4108-856d-49196887c07d",
+                "name": "Shubh Sharma",
+                "cricbuzz_id": "1467788"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 17,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.4
+            },
+            {
+              "bowler": {
+                "id": "2958faf6-f7d1-4150-aa9e-e261a629ba0d",
+                "name": "Anukul Roy",
+                "cricbuzz_id": "12344"
+              },
+              "o": 8,
+              "m": 1,
+              "r": 33,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.1
+            },
+            {
+              "bowler": {
+                "id": "78e761b8-9e7b-4b6e-a804-cc1a9e283bf0",
+                "name": "Utkarsh Singh",
+                "cricbuzz_id": "12630"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 21,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.2
+            },
+            {
+              "bowler": {
+                "id": "8bf9fce7-35d8-4a4d-86c2-c6ac5b5c8ecb",
+                "name": "Md Kounain Quraishi",
+                "cricbuzz_id": "1467783"
+              },
+              "o": 1,
+              "m": 0,
+              "r": 9,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 9
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 5,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "a2a9d238-e1ab-45e8-b406-7698d38f9fdb",
+                "name": "Harsh Raj Harendrakumar",
+                "cricbuzz_id": "1486284"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "e870bb93-e08d-4b22-9e21-87e69f247184",
+                "name": "Shikhar Mohan",
+                "cricbuzz_id": "1463383"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "d6ae1c72-a304-4108-856d-49196887c07d",
+                "name": "Shubh Sharma",
+                "cricbuzz_id": "1467788"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "78e761b8-9e7b-4b6e-a804-cc1a9e283bf0",
+                "name": "Utkarsh Singh",
+                "cricbuzz_id": "12630"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Haryana Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "e870bb93-e08d-4b22-9e21-87e69f247184",
+                "name": "Shikhar Mohan",
+                "cricbuzz_id": "1463383"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "61951cc0-f573-4638-ab85-17e0ec045422",
+                "name": "Sumit Kumar",
+                "cricbuzz_id": "10305"
+              },
+              "catcher": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "dismissal-text": "c Rahul Tewatia b Sumit Kumar",
+              "r": 3,
+              "b": 6,
+              "4s": 0,
+              "6s": 0,
+              "sr": 50
+            },
+            {
+              "batsman": {
+                "id": "78e761b8-9e7b-4b6e-a804-cc1a9e283bf0",
+                "name": "Utkarsh Singh",
+                "cricbuzz_id": "12630"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "ae1ea69c-2225-4c8a-b80a-20a391e08075",
+                "name": "Ganesh Suthar",
+                "cricbuzz_id": "1486102"
+              },
+              "catcher": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "dismissal-text": "c Kanishk Chouhan b Ganesh Suthar",
+              "r": 62,
+              "b": 84,
+              "4s": 9,
+              "6s": 1,
+              "sr": 73.81
+            },
+            {
+              "batsman": {
+                "id": "c008bc20-b1ad-4df2-b3c4-35eaa7965aa0",
+                "name": "Sharandeep Singh",
+                "cricbuzz_id": "1432873"
+              },
+              "dismissal-text": "not out",
+              "r": 79,
+              "b": 102,
+              "4s": 8,
+              "6s": 1,
+              "sr": 77.45
+            },
+            {
+              "batsman": {
+                "id": "8b30fc91-1c7d-4fc9-899c-c795614a42a9",
+                "name": "Kumar Kushagra",
+                "cricbuzz_id": "15779"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "0d704a13-518a-40a7-bb93-0fc0d92af9e2",
+                "name": "Yuzvendra Chahal",
+                "cricbuzz_id": "7910"
+              },
+              "catcher": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "dismissal-text": "c Rahul Tewatia b Yuzvendra Chahal",
+              "r": 20,
+              "b": 10,
+              "4s": 1,
+              "6s": 2,
+              "sr": 200
+            },
+            {
+              "batsman": {
+                "id": "5d85ff9a-fe87-4b27-bf34-ad7bd74d5195",
+                "name": "Virat Singh",
+                "cricbuzz_id": "10213"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "dismissal-text": "c Yashvardhan Dalal b Anshul Kamboj",
+              "r": 0,
+              "b": 2,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            },
+            {
+              "batsman": {
+                "id": "2958faf6-f7d1-4150-aa9e-e261a629ba0d",
+                "name": "Anukul Roy",
+                "cricbuzz_id": "12344"
+              },
+              "dismissal-text": "not out",
+              "r": 22,
+              "b": 28,
+              "4s": 1,
+              "6s": 0,
+              "sr": 78.57
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "cbe808da-727a-4d9c-b3be-6eb431217483",
+                "name": "Anshul Kamboj",
+                "cricbuzz_id": "14598"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 40,
+              "w": 1,
+              "nb": 1,
+              "wd": 4,
+              "eco": 5
+            },
+            {
+              "bowler": {
+                "id": "61951cc0-f573-4638-ab85-17e0ec045422",
+                "name": "Sumit Kumar",
+                "cricbuzz_id": "10305"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 37,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 6.2
+            },
+            {
+              "bowler": {
+                "id": "ae1ea69c-2225-4c8a-b80a-20a391e08075",
+                "name": "Ganesh Suthar",
+                "cricbuzz_id": "1486102"
+              },
+              "o": 9.3,
+              "m": 0,
+              "r": 47,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 4.9
+            },
+            {
+              "bowler": {
+                "id": "0d704a13-518a-40a7-bb93-0fc0d92af9e2",
+                "name": "Yuzvendra Chahal",
+                "cricbuzz_id": "7910"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 53,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 5.3
+            },
+            {
+              "bowler": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 17,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.4
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "085d49b0-d5e5-4fc5-955b-39758a134545",
+                "name": "Rahul Tewatia",
+                "cricbuzz_id": "9693"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "2dbbe6b1-b7a7-4609-810a-df536c049ee0",
+                "name": "Kanishk Chouhan",
+                "cricbuzz_id": "1457033"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "36053463-e430-4ec3-9bc0-c0efca6bc3b5",
+                "name": "Yashvardhan Dalal",
+                "cricbuzz_id": "1463606"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Jharkhand Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 32,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 1,
+      "queryTime": 21.6718,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

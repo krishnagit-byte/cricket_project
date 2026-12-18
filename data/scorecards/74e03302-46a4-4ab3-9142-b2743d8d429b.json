@@ -1,0 +1,820 @@
+{
+  "collected_at": "2026-12-17T00:39:11+00:00",
+  "timestamp": 1797467951265,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "74e03302-46a4-4ab3-9142-b2743d8d429b",
+      "name": "Gujarat vs Saurashtra, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Gujarat won by 3 wkts",
+      "venue": "KSCA Cricket Ground, Alur",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Gujarat",
+        "Saurashtra"
+      ],
+      "teamInfo": [
+        {
+          "name": "Gujarat",
+          "shortname": "GUJ",
+          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
+        },
+        {
+          "name": "Saurashtra",
+          "shortname": "SAUR",
+          "img": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 286,
+          "w": 9,
+          "o": 50,
+          "inning": "Saurashtra Inning 1"
+        },
+        {
+          "r": 290,
+          "w": 7,
+          "o": 44.1,
+          "inning": "Gujarat Inning 1"
+        }
+      ],
+      "tossWinner": "gujarat",
+      "tossChoice": "bowl",
+      "matchWinner": "Gujarat",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "945e8c51-deba-44c0-b3bb-619392161755",
+                "name": "Vishvaraj Jadeja",
+                "cricbuzz_id": "13493"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "11c330c1-bc1d-4116-b12d-99f35b8ab4fa",
+                "name": "Arzan Nagwaswalla",
+                "cricbuzz_id": "13600"
+              },
+              "catcher": {
+                "id": "ddedab90-a947-43b4-a3d8-f2b0d23dd2cf",
+                "name": "Japagnya Bhatt",
+                "cricbuzz_id": "1465528"
+              },
+              "dismissal-text": "c Japagnya Bhatt b Nagwaswalla",
+              "r": 109,
+              "b": 124,
+              "4s": 13,
+              "6s": 1,
+              "sr": 87.9
+            },
+            {
+              "batsman": {
+                "id": "ba4ccd66-8c2f-406d-aa4f-85316615524e",
+                "name": "Harvik Desai",
+                "cricbuzz_id": "12088"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "ddedab90-a947-43b4-a3d8-f2b0d23dd2cf",
+                "name": "Japagnya Bhatt",
+                "cricbuzz_id": "1465528"
+              },
+              "catcher": {
+                "id": "bc2a9f57-d9b9-43b4-bde9-3664810abe37",
+                "name": "Smit Patel",
+                "cricbuzz_id": "48550"
+              },
+              "dismissal-text": "c Smit Patel b Japagnya Bhatt",
+              "r": 48,
+              "b": 55,
+              "4s": 6,
+              "6s": 2,
+              "sr": 87.27
+            },
+            {
+              "batsman": {
+                "id": "ee9ffd53-c57d-4808-8d29-f3798b221338",
+                "name": "Prerak Mankad",
+                "cricbuzz_id": "11054"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "ddedab90-a947-43b4-a3d8-f2b0d23dd2cf",
+                "name": "Japagnya Bhatt",
+                "cricbuzz_id": "1465528"
+              },
+              "dismissal-text": "b Japagnya Bhatt",
+              "r": 0,
+              "b": 1,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            },
+            {
+              "batsman": {
+                "id": "579d1bb1-824d-4cfb-8ba0-f39c3d811341",
+                "name": "Chirag Jani",
+                "cricbuzz_id": "8270"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "ddedab90-a947-43b4-a3d8-f2b0d23dd2cf",
+                "name": "Japagnya Bhatt",
+                "cricbuzz_id": "1465528"
+              },
+              "catcher": {
+                "id": "11c330c1-bc1d-4116-b12d-99f35b8ab4fa",
+                "name": "Arzan Nagwaswalla",
+                "cricbuzz_id": "13600"
+              },
+              "dismissal-text": "c Nagwaswalla b Japagnya Bhatt",
+              "r": 45,
+              "b": 61,
+              "4s": 3,
+              "6s": 1,
+              "sr": 73.77
+            },
+            {
+              "batsman": {
+                "id": "ceec68df-7470-4abb-af90-a5f7a378b782",
+                "name": "Sammar Gajjar",
+                "cricbuzz_id": "36531"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "9a71201c-c377-45aa-a355-1af6d2c4bae3",
+                "name": "Ravi Bishnoi",
+                "cricbuzz_id": "14659"
+              },
+              "catcher": {
+                "id": "670ae8ac-4fe9-4f0c-84ee-320b13039f34",
+                "name": "Axar Patel",
+                "cricbuzz_id": "8808"
+              },
+              "dismissal-text": "c Axar Patel b Ravi Bishnoi",
+              "r": 32,
+              "b": 30,
+              "4s": 3,
+              "6s": 0,
+              "sr": 106.67
+            },
+            {
+              "batsman": {
+                "id": "e2be0ed0-3a27-46fc-9f7c-c8cf8e9e5430",
+                "name": "Ruchit Ahir",
+                "cricbuzz_id": "48554"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "02f764be-3607-4301-a6b7-3d18de8fd14b",
+                "name": "Vishal Jayswal",
+                "cricbuzz_id": "32931"
+              },
+              "catcher": {
+                "id": "670ae8ac-4fe9-4f0c-84ee-320b13039f34",
+                "name": "Axar Patel",
+                "cricbuzz_id": "8808"
+              },
+              "dismissal-text": "c Axar Patel b Vishal Jayswal",
+              "r": 2,
+              "b": 6,
+              "4s": 0,
+              "6s": 0,
+              "sr": 33.33
+            },
+            {
+              "batsman": {
+                "id": "34c2a910-aa38-4669-bec8-d12b9e90b458",
+                "name": "Hetvik Kotak ",
+                "cricbuzz_id": "14915"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "9a71201c-c377-45aa-a355-1af6d2c4bae3",
+                "name": "Ravi Bishnoi",
+                "cricbuzz_id": "14659"
+              },
+              "catcher": {
+                "id": "02f764be-3607-4301-a6b7-3d18de8fd14b",
+                "name": "Vishal Jayswal",
+                "cricbuzz_id": "32931"
+              },
+              "dismissal-text": "c Vishal Jayswal b Ravi Bishnoi",
+              "r": 19,
+              "b": 15,
+              "4s": 1,
+              "6s": 1,
+              "sr": 126.67
+            },
+            {
+              "batsman": {
+                "id": "c1ea1382-3991-447f-8d82-9beb91c371fb",
+                "name": "Parth Bhut ",
+                "cricbuzz_id": "14880"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "11c330c1-bc1d-4116-b12d-99f35b8ab4fa",
+                "name": "Arzan Nagwaswalla",
+                "cricbuzz_id": "13600"
+              },
+              "catcher": {
+                "id": "c372d0b3-9a9a-4e5e-8a40-95432fc185c2",
+                "name": "Jaymeet Patel",
+                "cricbuzz_id": "1432131"
+              },
+              "dismissal-text": "c Jaymeet Patel b Nagwaswalla",
+              "r": 5,
+              "b": 5,
+              "4s": 1,
+              "6s": 0,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "a25036dd-87e6-4038-b98f-b2f20ea6fb06",
+                "name": "Chetan Sakariya",
+                "cricbuzz_id": "13494"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "11c330c1-bc1d-4116-b12d-99f35b8ab4fa",
+                "name": "Arzan Nagwaswalla",
+                "cricbuzz_id": "13600"
+              },
+              "catcher": {
+                "id": "9a71201c-c377-45aa-a355-1af6d2c4bae3",
+                "name": "Ravi Bishnoi",
+                "cricbuzz_id": "14659"
+              },
+              "dismissal-text": "c Ravi Bishnoi b Nagwaswalla",
+              "r": 0,
+              "b": 1,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            },
+            {
+              "batsman": {
+                "id": "4bed280e-38a2-4060-a06c-ceab9f13254e",
+                "name": "Pranav Karia ",
+                "cricbuzz_id": "14893"
+              },
+              "dismissal-text": "not out",
+              "r": 1,
+              "b": 3,
+              "4s": 0,
+              "6s": 0,
+              "sr": 33.33
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "11c330c1-bc1d-4116-b12d-99f35b8ab4fa",
+                "name": "Arzan Nagwaswalla",
+                "cricbuzz_id": "13600"
+              },
+              "o": 9,
+              "m": 1,
+              "r": 51,
+              "w": 3,
+              "nb": 1,
+              "wd": 5,
+              "eco": 5.7
+            },
+            {
+              "bowler": {
+                "id": "9a71201c-c377-45aa-a355-1af6d2c4bae3",
+                "name": "Ravi Bishnoi",
+                "cricbuzz_id": "14659"
+              },
+              "o": 10,
+              "m": 1,
+              "r": 30,
+              "w": 2,
+              "nb": 0,
+              "wd": 1,
+              "eco": 3
+            },
+            {
+              "bowler": {
+                "id": "a407cac1-990c-4ece-80e3-aedcbbcd3d0a",
+                "name": "Chintan Gaja",
+                "cricbuzz_id": "11867"
+              },
+              "o": 7,
+              "m": 1,
+              "r": 48,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.9
+            },
+            {
+              "bowler": {
+                "id": "670ae8ac-4fe9-4f0c-84ee-320b13039f34",
+                "name": "Axar Patel",
+                "cricbuzz_id": "8808"
+              },
+              "o": 7,
+              "m": 1,
+              "r": 45,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.4
+            },
+            {
+              "bowler": {
+                "id": "ddedab90-a947-43b4-a3d8-f2b0d23dd2cf",
+                "name": "Japagnya Bhatt",
+                "cricbuzz_id": "1465528"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 43,
+              "w": 3,
+              "nb": 0,
+              "wd": 1,
+              "eco": 4.8
+            },
+            {
+              "bowler": {
+                "id": "02f764be-3607-4301-a6b7-3d18de8fd14b",
+                "name": "Vishal Jayswal",
+                "cricbuzz_id": "32931"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 53,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 6.6
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "ddedab90-a947-43b4-a3d8-f2b0d23dd2cf",
+                "name": "Japagnya Bhatt",
+                "cricbuzz_id": "1465528"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1
+            },
+            {
+              "catcher": {
+                "id": "bc2a9f57-d9b9-43b4-bde9-3664810abe37",
+                "name": "Smit Patel",
+                "cricbuzz_id": "48550"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "11c330c1-bc1d-4116-b12d-99f35b8ab4fa",
+                "name": "Arzan Nagwaswalla",
+                "cricbuzz_id": "13600"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "670ae8ac-4fe9-4f0c-84ee-320b13039f34",
+                "name": "Axar Patel",
+                "cricbuzz_id": "8808"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "02f764be-3607-4301-a6b7-3d18de8fd14b",
+                "name": "Vishal Jayswal",
+                "cricbuzz_id": "32931"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "c372d0b3-9a9a-4e5e-8a40-95432fc185c2",
+                "name": "Jaymeet Patel",
+                "cricbuzz_id": "1432131"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "9a71201c-c377-45aa-a355-1af6d2c4bae3",
+                "name": "Ravi Bishnoi",
+                "cricbuzz_id": "14659"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Saurashtra Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "bc2a9f57-d9b9-43b4-bde9-3664810abe37",
+                "name": "Smit Patel",
+                "cricbuzz_id": "48550"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "a0b1e33c-5ac5-4009-b5c4-33597e060273",
+                "name": "Ankur Panwar",
+                "cricbuzz_id": "48477"
+              },
+              "dismissal-text": "b Ankur Panwar",
+              "r": 11,
+              "b": 24,
+              "4s": 1,
+              "6s": 0,
+              "sr": 45.83
+            },
+            {
+              "batsman": {
+                "id": "bc77a4ef-1f41-4608-bb4e-4022e0c2c4de",
+                "name": "Aarya Desai",
+                "cricbuzz_id": "38132"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a0b1e33c-5ac5-4009-b5c4-33597e060273",
+                "name": "Ankur Panwar",
+                "cricbuzz_id": "48477"
+              },
+              "catcher": {
+                "id": "945e8c51-deba-44c0-b3bb-619392161755",
+                "name": "Vishvaraj Jadeja",
+                "cricbuzz_id": "13493"
+              },
+              "dismissal-text": "c Vishvaraj Jadeja b Ankur Panwar",
+              "r": 69,
+              "b": 62,
+              "4s": 8,
+              "6s": 3,
+              "sr": 111.29
+            },
+            {
+              "batsman": {
+                "id": "34ae4dde-3ec7-48a7-a2c1-d4e55122ff68",
+                "name": "Urvil Patel",
+                "cricbuzz_id": "13476"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c1ea1382-3991-447f-8d82-9beb91c371fb",
+                "name": "Parth Bhut ",
+                "cricbuzz_id": "14880"
+              },
+              "catcher": {
+                "id": "a25036dd-87e6-4038-b98f-b2f20ea6fb06",
+                "name": "Chetan Sakariya",
+                "cricbuzz_id": "13494"
+              },
+              "dismissal-text": "c Chetan Sakariya b Parth Bhut",
+              "r": 17,
+              "b": 14,
+              "4s": 2,
+              "6s": 1,
+              "sr": 121.43
+            },
+            {
+              "batsman": {
+                "id": "c372d0b3-9a9a-4e5e-8a40-95432fc185c2",
+                "name": "Jaymeet Patel",
+                "cricbuzz_id": "1432131"
+              },
+              "dismissal": "runout",
+              "bowler": {
+                "id": "ceec68df-7470-4abb-af90-a5f7a378b782",
+                "name": "Sammar Gajjar",
+                "cricbuzz_id": "36531"
+              },
+              "catcher": {
+                "id": "ceec68df-7470-4abb-af90-a5f7a378b782",
+                "name": "Sammar Gajjar",
+                "cricbuzz_id": "36531"
+              },
+              "dismissal-text": "run out (Sammar Gajjar)",
+              "r": 40,
+              "b": 44,
+              "4s": 3,
+              "6s": 0,
+              "sr": 90.91
+            },
+            {
+              "batsman": {
+                "id": "670ae8ac-4fe9-4f0c-84ee-320b13039f34",
+                "name": "Axar Patel",
+                "cricbuzz_id": "8808"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "a25036dd-87e6-4038-b98f-b2f20ea6fb06",
+                "name": "Chetan Sakariya",
+                "cricbuzz_id": "13494"
+              },
+              "dismissal-text": "b Chetan Sakariya",
+              "r": 70,
+              "b": 69,
+              "4s": 7,
+              "6s": 1,
+              "sr": 101.45
+            },
+            {
+              "batsman": {
+                "id": "cd5a9124-db0b-4cf8-b541-4f8830e02c0c",
+                "name": "Ashutosh Sharma",
+                "cricbuzz_id": "13497"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "579d1bb1-824d-4cfb-8ba0-f39c3d811341",
+                "name": "Chirag Jani",
+                "cricbuzz_id": "8270"
+              },
+              "catcher": {
+                "id": "a25036dd-87e6-4038-b98f-b2f20ea6fb06",
+                "name": "Chetan Sakariya",
+                "cricbuzz_id": "13494"
+              },
+              "dismissal-text": "c Chetan Sakariya b Chirag Jani",
+              "r": 12,
+              "b": 16,
+              "4s": 1,
+              "6s": 0,
+              "sr": 75
+            },
+            {
+              "batsman": {
+                "id": "02f764be-3607-4301-a6b7-3d18de8fd14b",
+                "name": "Vishal Jayswal",
+                "cricbuzz_id": "32931"
+              },
+              "dismissal-text": "not out",
+              "r": 46,
+              "b": 25,
+              "4s": 6,
+              "6s": 2,
+              "sr": 184
+            },
+            {
+              "batsman": {
+                "id": "a407cac1-990c-4ece-80e3-aedcbbcd3d0a",
+                "name": "Chintan Gaja",
+                "cricbuzz_id": "11867"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "579d1bb1-824d-4cfb-8ba0-f39c3d811341",
+                "name": "Chirag Jani",
+                "cricbuzz_id": "8270"
+              },
+              "catcher": {
+                "id": "34c2a910-aa38-4669-bec8-d12b9e90b458",
+                "name": "Hetvik Kotak ",
+                "cricbuzz_id": "14915"
+              },
+              "dismissal-text": "c Hetvik Kotak b Chirag Jani",
+              "r": 9,
+              "b": 7,
+              "4s": 2,
+              "6s": 0,
+              "sr": 128.57
+            },
+            {
+              "batsman": {
+                "id": "9a71201c-c377-45aa-a355-1af6d2c4bae3",
+                "name": "Ravi Bishnoi",
+                "cricbuzz_id": "14659"
+              },
+              "dismissal-text": "not out",
+              "r": 9,
+              "b": 4,
+              "4s": 2,
+              "6s": 0,
+              "sr": 225
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "a25036dd-87e6-4038-b98f-b2f20ea6fb06",
+                "name": "Chetan Sakariya",
+                "cricbuzz_id": "13494"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 66,
+              "w": 1,
+              "nb": 0,
+              "wd": 2,
+              "eco": 7.3
+            },
+            {
+              "bowler": {
+                "id": "579d1bb1-824d-4cfb-8ba0-f39c3d811341",
+                "name": "Chirag Jani",
+                "cricbuzz_id": "8270"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 42,
+              "w": 2,
+              "nb": 0,
+              "wd": 2,
+              "eco": 5.2
+            },
+            {
+              "bowler": {
+                "id": "a0b1e33c-5ac5-4009-b5c4-33597e060273",
+                "name": "Ankur Panwar",
+                "cricbuzz_id": "48477"
+              },
+              "o": 8.1,
+              "m": 0,
+              "r": 57,
+              "w": 2,
+              "nb": 0,
+              "wd": 0,
+              "eco": 7
+            },
+            {
+              "bowler": {
+                "id": "c1ea1382-3991-447f-8d82-9beb91c371fb",
+                "name": "Parth Bhut ",
+                "cricbuzz_id": "14880"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 64,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 8
+            },
+            {
+              "bowler": {
+                "id": "4bed280e-38a2-4060-a06c-ceab9f13254e",
+                "name": "Pranav Karia ",
+                "cricbuzz_id": "14893"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 34,
+              "w": 0,
+              "nb": 0,
+              "wd": 2,
+              "eco": 5.7
+            },
+            {
+              "bowler": {
+                "id": "ee9ffd53-c57d-4808-8d29-f3798b221338",
+                "name": "Prerak Mankad",
+                "cricbuzz_id": "11054"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 26,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.2
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "945e8c51-deba-44c0-b3bb-619392161755",
+                "name": "Vishvaraj Jadeja",
+                "cricbuzz_id": "13493"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "a25036dd-87e6-4038-b98f-b2f20ea6fb06",
+                "name": "Chetan Sakariya",
+                "cricbuzz_id": "13494"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1
+            },
+            {
+              "catcher": {
+                "id": "ceec68df-7470-4abb-af90-a5f7a378b782",
+                "name": "Sammar Gajjar",
+                "cricbuzz_id": "36531"
+              },
+              "stumped": 0,
+              "runout": 1,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "34c2a910-aa38-4669-bec8-d12b9e90b458",
+                "name": "Hetvik Kotak ",
+                "cricbuzz_id": "14915"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "a0b1e33c-5ac5-4009-b5c4-33597e060273",
+                "name": "Ankur Panwar",
+                "cricbuzz_id": "48477"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Gujarat Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 63,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 12,
+      "queryTime": 35.6143,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

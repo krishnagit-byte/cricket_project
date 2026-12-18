@@ -1,0 +1,443 @@
+{
+  "collected_at": "2026-12-17T00:54:12+00:00",
+  "timestamp": 1797468852954,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "c01bee15-ee17-456a-bf86-f90fccff1422",
+      "name": "Jammu and Kashmir vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Mumbai won by 7 wkts",
+      "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Jammu and Kashmir",
+        "Mumbai"
+      ],
+      "teamInfo": [
+        {
+          "name": "Jammu and Kashmir",
+          "shortname": "JK",
+          "img": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=48"
+        },
+        {
+          "name": "Mumbai",
+          "shortname": "MUM",
+          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 209,
+          "w": 10,
+          "o": 46.3,
+          "inning": "Jammu and Kashmir Inning 1"
+        },
+        {
+          "r": 211,
+          "w": 3,
+          "o": 28.2,
+          "inning": "Mumbai Inning 1"
+        }
+      ],
+      "tossWinner": "mumbai",
+      "tossChoice": "bowl",
+      "matchWinner": "Mumbai",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "c254f50e-cafb-4676-8169-4142e9f2edf8",
+                "name": "Qamran Iqbal",
+                "cricbuzz_id": "14467"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "9d412bea-6a7e-4655-8c8b-68f2d9900d98",
+                "name": "Musheer Khan",
+                "cricbuzz_id": "27424"
+              },
+              "catcher": {
+                "id": "6811edcf-6cdf-4959-b97e-7f5b8ff2a75a",
+                "name": "Suved Parkar",
+                "cricbuzz_id": "15417"
+              },
+              "dismissal-text": "c Suved Parkar b Musheer Khan",
+              "r": 37,
+              "b": 59,
+              "4s": 4,
+              "6s": 0,
+              "sr": 62.71
+            },
+            {
+              "batsman": {
+                "id": "9480336c-5f6c-480e-abe6-228955c044d3",
+                "name": "Shubham Khajuria",
+                "cricbuzz_id": "8937"
+              },
+              "dismissal": "lbw",
+              "bowler": {
+                "id": "22ee45d8-0538-4e3e-a758-c515f9b86d11",
+                "name": "Shivam Dube",
+                "cricbuzz_id": "11195"
+              },
+              "dismissal-text": "lbw b Shivam Dube",
+              "r": 61,
+              "b": 72,
+              "4s": 1,
+              "6s": 4,
+              "sr": 84.72
+            },
+            {
+              "batsman": {
+                "id": "87d7d4b4-974c-4280-95ff-937adc12d00a",
+                "name": "Yawer Hassan",
+                "cricbuzz_id": "1450629"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "22ee45d8-0538-4e3e-a758-c515f9b86d11",
+                "name": "Shivam Dube",
+                "cricbuzz_id": "11195"
+              },
+              "catcher": {
+                "id": "5dce21fc-dfdf-44f2-96f2-d09fae4239cf",
+                "name": "Akash Anand",
+                "cricbuzz_id": "14925"
+              },
+              "dismissal-text": "c Akash Anand b Shivam Dube",
+              "r": 27,
+              "b": 26,
+              "4s": 2,
+              "6s": 1,
+              "sr": 103.85
+            },
+            {
+              "batsman": {
+                "id": "c49f6669-ad6f-491d-92d2-885981dd5819",
+                "name": "Vivrant Sharma",
+                "cricbuzz_id": "19302"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c1257351-51ca-446f-b7f5-01fe92e75076",
+                "name": "Shardul Thakur",
+                "cricbuzz_id": "8683"
+              },
+              "catcher": {
+                "id": "5dce21fc-dfdf-44f2-96f2-d09fae4239cf",
+                "name": "Akash Anand",
+                "cricbuzz_id": "14925"
+              },
+              "dismissal-text": "c Akash Anand b Shardul Thakur",
+              "r": 34,
+              "b": 45,
+              "4s": 4,
+              "6s": 0,
+              "sr": 75.56
+            },
+            {
+              "batsman": {
+                "id": "a2e7d16b-f12a-4313-bf33-5057b30266a9",
+                "name": "Abdul Samad",
+                "cricbuzz_id": "1425621"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "22ee45d8-0538-4e3e-a758-c515f9b86d11",
+                "name": "Shivam Dube",
+                "cricbuzz_id": "11195"
+              },
+              "catcher": {
+                "id": "5dce21fc-dfdf-44f2-96f2-d09fae4239cf",
+                "name": "Akash Anand",
+                "cricbuzz_id": "14925"
+              },
+              "dismissal-text": "c Akash Anand b Shivam Dube",
+              "r": 1,
+              "b": 6,
+              "4s": 0,
+              "6s": 0,
+              "sr": 16.67
+            },
+            {
+              "batsman": {
+                "id": "3b4fbc2e-ceba-4295-8a99-6ae7a1ec641e",
+                "name": "Kanhaiya Wadhawan",
+                "cricbuzz_id": "14507"
+              },
+              "dismissal": "lbw",
+              "bowler": {
+                "id": "fadc549d-a692-48eb-ab3b-8bde97274790",
+                "name": "Tanush Kotian",
+                "cricbuzz_id": "13216"
+              },
+              "dismissal-text": "lbw b Tanush Kotian",
+              "r": 12,
+              "b": 15,
+              "4s": 2,
+              "6s": 0,
+              "sr": 80
+            },
+            {
+              "batsman": {
+                "id": "c8999bc3-c29c-4d41-93c1-5f9fba44157d",
+                "name": "Sahil Lotra",
+                "cricbuzz_id": "34135"
+              },
+              "dismissal": "injury",
+              "dismissal-text": "retd hurt",
+              "r": 2,
+              "b": 3,
+              "4s": 0,
+              "6s": 0,
+              "sr": 66.67
+            },
+            {
+              "batsman": {
+                "id": "c1caa8e8-5a12-4aaa-967f-4855e261ce9c",
+                "name": "Vanshaj Sharma",
+                "cricbuzz_id": "52442"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "6ff54380-820f-48d1-bee7-58378d9e8138",
+                "name": "Shams Mulani",
+                "cricbuzz_id": "13496"
+              },
+              "dismissal-text": "b Shams Mulani",
+              "r": 8,
+              "b": 25,
+              "4s": 0,
+              "6s": 0,
+              "sr": 32
+            },
+            {
+              "batsman": {
+                "id": "8fabee3c-244c-4ead-8f96-2ec79540d33f",
+                "name": "Auqib Nabi",
+                "cricbuzz_id": "14179"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c1257351-51ca-446f-b7f5-01fe92e75076",
+                "name": "Shardul Thakur",
+                "cricbuzz_id": "8683"
+              },
+              "catcher": {
+                "id": "22ee45d8-0538-4e3e-a758-c515f9b86d11",
+                "name": "Shivam Dube",
+                "cricbuzz_id": "11195"
+              },
+              "dismissal-text": "c Shivam Dube b Shardul Thakur",
+              "r": 6,
+              "b": 6,
+              "4s": 0,
+              "6s": 1,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "b367db88-a73e-445f-8cdd-3f6335617b07",
+                "name": "Umran Malik",
+                "cricbuzz_id": "19027"
+              },
+              "dismissal-text": "batting",
+              "r": 12,
+              "b": 12,
+              "4s": 1,
+              "6s": 0,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "9cf6ac67-16a1-4655-9f47-83403e717587",
+                "name": "Sunil Kumar",
+                "cricbuzz_id": "33127"
+              },
+              "dismissal-text": "batting",
+              "r": 0,
+              "b": 9,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "c1257351-51ca-446f-b7f5-01fe92e75076",
+                "name": "Shardul Thakur",
+                "cricbuzz_id": "8683"
+              },
+              "o": 10,
+              "m": 1,
+              "r": 37,
+              "w": 2,
+              "nb": 0,
+              "wd": 2,
+              "eco": 3.7
+            },
+            {
+              "bowler": {
+                "id": "f3876b65-0643-49df-9255-4a06dd3fa051",
+                "name": "Tushar Deshpande",
+                "cricbuzz_id": "11307"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 32,
+              "w": 0,
+              "nb": 0,
+              "wd": 1,
+              "eco": 5.3
+            },
+            {
+              "bowler": {
+                "id": "22ee45d8-0538-4e3e-a758-c515f9b86d11",
+                "name": "Shivam Dube",
+                "cricbuzz_id": "11195"
+              },
+              "o": 8.2,
+              "m": 0,
+              "r": 49,
+              "w": 3,
+              "nb": 0,
+              "wd": 1,
+              "eco": 5.9
+            },
+            {
+              "bowler": {
+                "id": "6ff54380-820f-48d1-bee7-58378d9e8138",
+                "name": "Shams Mulani",
+                "cricbuzz_id": "13496"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 27,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.4
+            },
+            {
+              "bowler": {
+                "id": "9d412bea-6a7e-4655-8c8b-68f2d9900d98",
+                "name": "Musheer Khan",
+                "cricbuzz_id": "27424"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 36,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.1
+            },
+            {
+              "bowler": {
+                "id": "fadc549d-a692-48eb-ab3b-8bde97274790",
+                "name": "Tanush Kotian",
+                "cricbuzz_id": "13216"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 23,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.3
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "6811edcf-6cdf-4959-b97e-7f5b8ff2a75a",
+                "name": "Suved Parkar",
+                "cricbuzz_id": "15417"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "5dce21fc-dfdf-44f2-96f2-d09fae4239cf",
+                "name": "Akash Anand",
+                "cricbuzz_id": "14925"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 3,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "22ee45d8-0538-4e3e-a758-c515f9b86d11",
+                "name": "Shivam Dube",
+                "cricbuzz_id": "11195"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 1,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 1,
+              "bowled": 0,
+              "catcher": {
+                "id": "fadc549d-a692-48eb-ab3b-8bde97274790",
+                "name": "Tanush Kotian",
+                "cricbuzz_id": "13216"
+              }
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "6ff54380-820f-48d1-bee7-58378d9e8138",
+                "name": "Shams Mulani",
+                "cricbuzz_id": "13496"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Jammu and Kashmir Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 74,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 1,
+      "queryTime": 18.9979,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

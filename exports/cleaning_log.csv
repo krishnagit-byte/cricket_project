@@ -1,0 +1,10 @@
+table,step,rows_before,rows_after,rows_removed
+matches,remove rows without match_id,349,349,0
+matches,one row per match,349,25,324
+live_snapshots,remove rows with missing score,650,650,0
+live_snapshots,remove impossible scores,650,650,0
+live_snapshots,remove repeated scores,650,50,600
+innings,one row per innings,98,50,48
+innings,remove impossible innings,50,50,0
+batting,remove empty and duplicate players,432,432,0
+bowling,remove empty and duplicate players,293,293,0

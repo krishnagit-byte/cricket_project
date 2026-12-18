@@ -1,0 +1,728 @@
+{
+  "collected_at": "2026-12-17T00:54:13+00:00",
+  "timestamp": 1797468853753,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "666076e8-b6a8-4993-948d-f441a889b177",
+      "name": "Baroda vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Baroda won by 6 wkts",
+      "venue": "Sanosara Cricket Ground B, Rajkot",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Baroda",
+        "Bihar"
+      ],
+      "teamInfo": [
+        {
+          "name": "Baroda",
+          "shortname": "BRD",
+          "img": "https://g.cricapi.com/iapi/11-637897788547716432.png?w=48"
+        },
+        {
+          "name": "Bihar",
+          "shortname": "BIH",
+          "img": "https://g.cricapi.com/iapi/13-637897789593616439.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 183,
+          "w": 10,
+          "o": 40.3,
+          "inning": "Bihar Inning 1"
+        },
+        {
+          "r": 186,
+          "w": 4,
+          "o": 23.3,
+          "inning": "Baroda Inning 1"
+        }
+      ],
+      "tossWinner": "baroda",
+      "tossChoice": "bowl",
+      "matchWinner": "Baroda",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "0f5502aa-40c8-43c6-a38f-1496000bd5b6",
+                "name": "Vaibhav Sooryavanshi",
+                "cricbuzz_id": "51791"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "4973618e-9295-474c-aa0c-8542f33bfc03",
+                "name": "Atit Sheth",
+                "cricbuzz_id": "9509"
+              },
+              "catcher": {
+                "id": "fef72c5f-2500-4d2f-a171-8c229a13b069",
+                "name": "Vikas Solanki",
+                "cricbuzz_id": "1461960"
+              },
+              "dismissal-text": "c V Solanki b Atit Sheth",
+              "r": 35,
+              "b": 36,
+              "4s": 3,
+              "6s": 3,
+              "sr": 97.22
+            },
+            {
+              "batsman": {
+                "id": "a72df3c9-5bfa-426c-b4b8-0bae43c72971",
+                "name": "Ashish Kumar Sharma",
+                "cricbuzz_id": "1483463"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "81c09c1b-1b1d-4e87-9eaa-d7d0a89a6159",
+                "name": "Krunal Pandya",
+                "cricbuzz_id": "11311"
+              },
+              "dismissal-text": "b Krunal Pandya",
+              "r": 49,
+              "b": 60,
+              "4s": 6,
+              "6s": 1,
+              "sr": 81.67
+            },
+            {
+              "batsman": {
+                "id": "e4510ae4-6274-4ff2-b933-5d7ac08db237",
+                "name": "Piyush Singh",
+                "cricbuzz_id": "14668"
+              },
+              "dismissal": "runout",
+              "bowler": {
+                "id": "5c0d1d47-026e-4ea5-960a-12d769f29011",
+                "name": "Shashwat Rawat",
+                "cricbuzz_id": "14690"
+              },
+              "catcher": {
+                "id": "5c0d1d47-026e-4ea5-960a-12d769f29011",
+                "name": "Shashwat Rawat",
+                "cricbuzz_id": "14690"
+              },
+              "dismissal-text": "run out (Shashwat Rawat)",
+              "r": 11,
+              "b": 17,
+              "4s": 0,
+              "6s": 0,
+              "sr": 64.71
+            },
+            {
+              "batsman": {
+                "id": "7373c242-ffaa-4118-93c1-9d1adbd6307f",
+                "name": "Ayush Loharuka",
+                "cricbuzz_id": "1431939"
+              },
+              "dismissal": "cb",
+              "bowler": {
+                "id": "54f216cf-c6e4-426b-a5b7-fc1b16888c5e",
+                "name": "Aryan Chavda",
+                "cricbuzz_id": "1467675"
+              },
+              "dismissal-text": "c and b Aryan Chavda",
+              "r": 4,
+              "b": 5,
+              "4s": 1,
+              "6s": 0,
+              "sr": 80
+            },
+            {
+              "batsman": {
+                "id": "749aeaf7-1215-4b6f-a7da-c4b73c9e1b5e",
+                "name": "Bipin Saurabh",
+                "cricbuzz_id": "21671"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "54f216cf-c6e4-426b-a5b7-fc1b16888c5e",
+                "name": "Aryan Chavda",
+                "cricbuzz_id": "1467675"
+              },
+              "dismissal-text": "b Aryan Chavda",
+              "r": 23,
+              "b": 38,
+              "4s": 1,
+              "6s": 0,
+              "sr": 60.53
+            },
+            {
+              "batsman": {
+                "id": "132ca1ff-d601-4162-9ed3-acef996f6f6c",
+                "name": "Altamish Ashraf",
+                "cricbuzz_id": "1482501"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "54f216cf-c6e4-426b-a5b7-fc1b16888c5e",
+                "name": "Aryan Chavda",
+                "cricbuzz_id": "1467675"
+              },
+              "catcher": {
+                "id": "fef72c5f-2500-4d2f-a171-8c229a13b069",
+                "name": "Vikas Solanki",
+                "cricbuzz_id": "1461960"
+              },
+              "dismissal-text": "c V Solanki b Aryan Chavda",
+              "r": 5,
+              "b": 16,
+              "4s": 0,
+              "6s": 0,
+              "sr": 31.25
+            },
+            {
+              "batsman": {
+                "id": "9f46b0e7-b3b9-4830-82b6-c69ea4971775",
+                "name": "Suraj Kashyap",
+                "cricbuzz_id": "18777"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "83d3de04-1a77-4bef-9f9d-86e73aa77605",
+                "name": "Priyanshu Moliya",
+                "cricbuzz_id": "36165"
+              },
+              "catcher": {
+                "id": "72e69691-e232-49ab-b9cd-18676e32b6c5",
+                "name": "Safvan Patel",
+                "cricbuzz_id": "14451"
+              },
+              "dismissal-text": "c Safvan Patel b Priyanshu Moliya",
+              "r": 2,
+              "b": 10,
+              "4s": 0,
+              "6s": 0,
+              "sr": 20
+            },
+            {
+              "batsman": {
+                "id": "c4d173b4-739f-472a-b2db-e9297ed5c388",
+                "name": "Himanshu Singh",
+                "cricbuzz_id": "1431849"
+              },
+              "dismissal-text": "not out",
+              "r": 15,
+              "b": 27,
+              "4s": 2,
+              "6s": 0,
+              "sr": 55.56
+            },
+            {
+              "batsman": {
+                "id": "28d5bc45-3a60-4143-a7fb-387785087933",
+                "name": "Mayank Kumar",
+                "cricbuzz_id": "1482661"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "4973618e-9295-474c-aa0c-8542f33bfc03",
+                "name": "Atit Sheth",
+                "cricbuzz_id": "9509"
+              },
+              "catcher": {
+                "id": "c702d147-7fb6-4f2a-94a8-743f342d1b9f",
+                "name": "Shivalik Sharma",
+                "cricbuzz_id": "14408"
+              },
+              "dismissal-text": "c Shivalik Sharma b Atit Sheth",
+              "r": 30,
+              "b": 30,
+              "4s": 6,
+              "6s": 0,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "f97d4aa4-b9fd-4820-8eb8-0612f7c9141c",
+                "name": "Prashant Singh",
+                "cricbuzz_id": "14644"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "4973618e-9295-474c-aa0c-8542f33bfc03",
+                "name": "Atit Sheth",
+                "cricbuzz_id": "9509"
+              },
+              "catcher": {
+                "id": "c702d147-7fb6-4f2a-94a8-743f342d1b9f",
+                "name": "Shivalik Sharma",
+                "cricbuzz_id": "14408"
+              },
+              "dismissal-text": "c Shivalik Sharma b Atit Sheth",
+              "r": 1,
+              "b": 4,
+              "4s": 0,
+              "6s": 0,
+              "sr": 25
+            },
+            {
+              "batsman": {
+                "id": "02247315-1e19-4e52-b800-5f39efaf3839",
+                "name": "Sakib Hussain",
+                "cricbuzz_id": "33129"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "81c09c1b-1b1d-4e87-9eaa-d7d0a89a6159",
+                "name": "Krunal Pandya",
+                "cricbuzz_id": "11311"
+              },
+              "catcher": {
+                "id": "5547db60-6b9f-4420-adb1-9be79078fb05",
+                "name": "Bhanu Pania",
+                "cricbuzz_id": "18697"
+              },
+              "dismissal-text": "c Bhanu Pania b Krunal Pandya",
+              "r": 0,
+              "b": 1,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "a1f7a1f3-f19c-43d2-bcd7-b4bae22f5842",
+                "name": "Rasikh Salam Dar",
+                "cricbuzz_id": "14274"
+              },
+              "o": 5,
+              "m": 1,
+              "r": 27,
+              "w": 0,
+              "nb": 0,
+              "wd": 2,
+              "eco": 5.4
+            },
+            {
+              "bowler": {
+                "id": "4973618e-9295-474c-aa0c-8542f33bfc03",
+                "name": "Atit Sheth",
+                "cricbuzz_id": "9509"
+              },
+              "o": 7,
+              "m": 1,
+              "r": 32,
+              "w": 3,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.6
+            },
+            {
+              "bowler": {
+                "id": "72e69691-e232-49ab-b9cd-18676e32b6c5",
+                "name": "Safvan Patel",
+                "cricbuzz_id": "14451"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 51,
+              "w": 0,
+              "nb": 1,
+              "wd": 1,
+              "eco": 6.4
+            },
+            {
+              "bowler": {
+                "id": "54f216cf-c6e4-426b-a5b7-fc1b16888c5e",
+                "name": "Aryan Chavda",
+                "cricbuzz_id": "1467675"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 35,
+              "w": 3,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.5
+            },
+            {
+              "bowler": {
+                "id": "81c09c1b-1b1d-4e87-9eaa-d7d0a89a6159",
+                "name": "Krunal Pandya",
+                "cricbuzz_id": "11311"
+              },
+              "o": 5.3,
+              "m": 0,
+              "r": 17,
+              "w": 2,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.1
+            },
+            {
+              "bowler": {
+                "id": "83d3de04-1a77-4bef-9f9d-86e73aa77605",
+                "name": "Priyanshu Moliya",
+                "cricbuzz_id": "36165"
+              },
+              "o": 5,
+              "m": 1,
+              "r": 17,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.4
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "fef72c5f-2500-4d2f-a171-8c229a13b069",
+                "name": "Vikas Solanki",
+                "cricbuzz_id": "1461960"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "5c0d1d47-026e-4ea5-960a-12d769f29011",
+                "name": "Shashwat Rawat",
+                "cricbuzz_id": "14690"
+              },
+              "stumped": 0,
+              "runout": 1,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "72e69691-e232-49ab-b9cd-18676e32b6c5",
+                "name": "Safvan Patel",
+                "cricbuzz_id": "14451"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "c702d147-7fb6-4f2a-94a8-743f342d1b9f",
+                "name": "Shivalik Sharma",
+                "cricbuzz_id": "14408"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "5547db60-6b9f-4420-adb1-9be79078fb05",
+                "name": "Bhanu Pania",
+                "cricbuzz_id": "18697"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "81c09c1b-1b1d-4e87-9eaa-d7d0a89a6159",
+                "name": "Krunal Pandya",
+                "cricbuzz_id": "11311"
+              }
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 1,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "54f216cf-c6e4-426b-a5b7-fc1b16888c5e",
+                "name": "Aryan Chavda",
+                "cricbuzz_id": "1467675"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Bihar Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "c702d147-7fb6-4f2a-94a8-743f342d1b9f",
+                "name": "Shivalik Sharma",
+                "cricbuzz_id": "14408"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "02247315-1e19-4e52-b800-5f39efaf3839",
+                "name": "Sakib Hussain",
+                "cricbuzz_id": "33129"
+              },
+              "catcher": {
+                "id": "132ca1ff-d601-4162-9ed3-acef996f6f6c",
+                "name": "Altamish Ashraf",
+                "cricbuzz_id": "1482501"
+              },
+              "dismissal-text": "c Altamish Ashraf b Sakib Hussain",
+              "r": 31,
+              "b": 19,
+              "4s": 5,
+              "6s": 1,
+              "sr": 163.16
+            },
+            {
+              "batsman": {
+                "id": "5c0d1d47-026e-4ea5-960a-12d769f29011",
+                "name": "Shashwat Rawat",
+                "cricbuzz_id": "14690"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "02247315-1e19-4e52-b800-5f39efaf3839",
+                "name": "Sakib Hussain",
+                "cricbuzz_id": "33129"
+              },
+              "dismissal-text": "b Sakib Hussain",
+              "r": 8,
+              "b": 15,
+              "4s": 0,
+              "6s": 1,
+              "sr": 53.33
+            },
+            {
+              "batsman": {
+                "id": "83d3de04-1a77-4bef-9f9d-86e73aa77605",
+                "name": "Priyanshu Moliya",
+                "cricbuzz_id": "36165"
+              },
+              "dismissal-text": "not out",
+              "r": 66,
+              "b": 48,
+              "4s": 9,
+              "6s": 1,
+              "sr": 137.5
+            },
+            {
+              "batsman": {
+                "id": "50a79a4e-c165-4f64-940d-8ce8b2d5dedb",
+                "name": "Vishnu Solanki",
+                "cricbuzz_id": "9245"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c4d173b4-739f-472a-b2db-e9297ed5c388",
+                "name": "Himanshu Singh",
+                "cricbuzz_id": "1431849"
+              },
+              "catcher": {
+                "id": "132ca1ff-d601-4162-9ed3-acef996f6f6c",
+                "name": "Altamish Ashraf",
+                "cricbuzz_id": "1482501"
+              },
+              "dismissal-text": "c Altamish Ashraf b Himanshu Singh",
+              "r": 57,
+              "b": 43,
+              "4s": 3,
+              "6s": 4,
+              "sr": 132.56
+            },
+            {
+              "batsman": {
+                "id": "e28de73b-f5df-49eb-bdf6-c50471319404",
+                "name": "Jitesh Sharma",
+                "cricbuzz_id": "10214"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c4d173b4-739f-472a-b2db-e9297ed5c388",
+                "name": "Himanshu Singh",
+                "cricbuzz_id": "1431849"
+              },
+              "catcher": {
+                "id": "132ca1ff-d601-4162-9ed3-acef996f6f6c",
+                "name": "Altamish Ashraf",
+                "cricbuzz_id": "1482501"
+              },
+              "dismissal-text": "c Altamish Ashraf b Himanshu Singh",
+              "r": 7,
+              "b": 4,
+              "4s": 0,
+              "6s": 1,
+              "sr": 175
+            },
+            {
+              "batsman": {
+                "id": "5547db60-6b9f-4420-adb1-9be79078fb05",
+                "name": "Bhanu Pania",
+                "cricbuzz_id": "18697"
+              },
+              "dismissal-text": "not out",
+              "r": 13,
+              "b": 12,
+              "4s": 1,
+              "6s": 1,
+              "sr": 108.33
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "f97d4aa4-b9fd-4820-8eb8-0612f7c9141c",
+                "name": "Prashant Singh",
+                "cricbuzz_id": "14644"
+              },
+              "o": 3,
+              "m": 0,
+              "r": 27,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 9
+            },
+            {
+              "bowler": {
+                "id": "02247315-1e19-4e52-b800-5f39efaf3839",
+                "name": "Sakib Hussain",
+                "cricbuzz_id": "33129"
+              },
+              "o": 6,
+              "m": 1,
+              "r": 27,
+              "w": 2,
+              "nb": 0,
+              "wd": 2,
+              "eco": 4.5
+            },
+            {
+              "bowler": {
+                "id": "9f46b0e7-b3b9-4830-82b6-c69ea4971775",
+                "name": "Suraj Kashyap",
+                "cricbuzz_id": "18777"
+              },
+              "o": 3.3,
+              "m": 0,
+              "r": 48,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 13.7
+            },
+            {
+              "bowler": {
+                "id": "28d5bc45-3a60-4143-a7fb-387785087933",
+                "name": "Mayank Kumar",
+                "cricbuzz_id": "1482661"
+              },
+              "o": 4,
+              "m": 0,
+              "r": 26,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.5
+            },
+            {
+              "bowler": {
+                "id": "c4d173b4-739f-472a-b2db-e9297ed5c388",
+                "name": "Himanshu Singh",
+                "cricbuzz_id": "1431849"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 39,
+              "w": 2,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.5
+            },
+            {
+              "bowler": {
+                "id": "0f5502aa-40c8-43c6-a38f-1496000bd5b6",
+                "name": "Vaibhav Sooryavanshi",
+                "cricbuzz_id": "51791"
+              },
+              "o": 1,
+              "m": 0,
+              "r": 17,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 17
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "132ca1ff-d601-4162-9ed3-acef996f6f6c",
+                "name": "Altamish Ashraf",
+                "cricbuzz_id": "1482501"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 3,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "02247315-1e19-4e52-b800-5f39efaf3839",
+                "name": "Sakib Hussain",
+                "cricbuzz_id": "33129"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Baroda Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 84,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 9,
+      "queryTime": 22.9072,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

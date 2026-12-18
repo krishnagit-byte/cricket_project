@@ -1,0 +1,51 @@
+match_id,innings_no,innings_label,runs,wickets,overs,source,balls,batting_team,all_out
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,325,9,50.0,scorecard,300,Delhi,False
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,329,5,48.4,scorecard,292,Punjab,False
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,317,6,50.0,scorecard,300,Odisha,False
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,321,6,49.1,scorecard,295,Assam,False
+3c284155-d42a-4387-a46f-cf29fb24ee24,1,Madhya Pradesh Inning 1,259,8,50.0,scorecard,300,Madhya Pradesh,False
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,263,6,49.3,scorecard,297,Andhra,False
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,313,6,50.0,scorecard,300,Tripura,False
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,318,5,43.1,scorecard,259,Puducherry,False
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,338,6,50.0,scorecard,300,Maharashtra,False
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",257,10,48.4,scorecard,292,Rajasthan,True
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,277,9,50.0,scorecard,300,Vidarbha,False
+482332c2-749c-4cd8-95fe-5f0347de53fb,2,Madhya Pradesh Inning 1,200,10,42.0,scorecard,252,Madhya Pradesh,True
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,247,10,47.3,scorecard,285,Chhattisgarh,True
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",220,10,49.2,scorecard,296,Goa,True
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,282,8,50.0,scorecard,300,Railways,False
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,285,4,48.0,scorecard,288,Andhra,False
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,332,7,50.0,scorecard,300,Tamil Nadu,False
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,290,8,50.0,scorecard,300,Uttarakhand,False
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,183,10,40.3,scorecard,243,Bihar,True
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,186,4,23.3,scorecard,141,Baroda,False
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,1,bhutan Inning 1,104,10,19.4,scorecard,118,Bhutan,True
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",108,7,19.1,scorecard,115,Bahrain,False
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,286,9,50.0,scorecard,300,Saurashtra,False
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,290,7,44.1,scorecard,265,Gujarat,False
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,177,7,20.0,scorecard,120,Maldives,False
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,153,10,19.2,scorecard,116,Bhutan,True
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,182,3,20.0,scorecard,120,Bahrain,False
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,166,10,19.4,scorecard,118,Maldives,True
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,242,10,49.0,scorecard,294,Himachal Pradesh,True
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",244,5,43.0,scorecard,258,Chandigarh,False
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,192,10,42.5,scorecard,257,Haryana,True
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2,Jharkhand Inning 1,194,4,38.3,scorecard,231,Jharkhand,False
+8c216e3d-591f-4320-a462-7286529bb982,1,bahrain Inning 1,168,4,20.0,scorecard,120,Bahrain,False
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",125,7,20.0,scorecard,120,Bhutan,False
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,284,6,50.0,scorecard,300,Jharkhand,False
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,289,5,47.2,scorecard,284,Saurashtra,False
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,414,6,50.0,scorecard,300,Gujarat,False
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,290,10,46.5,scorecard,281,Jammu and Kashmir,True
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,358,7,50.0,scorecard,300,Hyderabad,False
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,210,10,49.0,scorecard,294,Services,True
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,209,10,46.3,scorecard,279,Jammu and Kashmir,True
+c01bee15-ee17-456a-bf86-f90fccff1422,2,Mumbai Inning 1,211,3,28.2,scorecard,170,Mumbai,False
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,171,10,40.2,scorecard,242,Uttar Pradesh,True
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",175,8,49.3,scorecard,297,Kerala,False
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,283,10,50.0,scorecard,300,Hyderabad,True
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,279,8,50.0,scorecard,300,Haryana,False
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,355,7,50.0,scorecard,300,Bengal,False
+eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,348,8,49.0,scorecard,294,Karnataka,False
+84ede10e-a5b7-4705-826c-230db6988f63,1,Tamil Nadu Inning 1,422,6,50.0,live snapshot,300,Tamil Nadu,False
+84ede10e-a5b7-4705-826c-230db6988f63,2,Bihar Inning 1,418,8,50.0,live snapshot,300,Bihar,False

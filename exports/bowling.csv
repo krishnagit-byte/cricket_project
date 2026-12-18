@@ -1,0 +1,294 @@
+match_id,innings_no,innings_label,bowler,overs,maidens,runs,wickets,economy,batting_team
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Sukhdeep Bajwa,6.0,0,51,0,8.5,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Ashwani Kumar,4.0,0,34,0,8.5,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Naman Dhir,2.3,0,24,0,9.6,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Gursimran Singh,6.0,0,59,1,9.8,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Abhishek Sharma,10.0,1,38,0,3.8,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Harpreet Brar,10.0,0,48,2,4.8,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Sanvir Singh,8.3,0,41,4,4.8,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,1,Delhi Inning 1,Ramandeep Singh,3.0,0,24,1,8.0,Delhi
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,Money Grewal,7.4,1,62,2,8.1,Punjab
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,Prince Yadav,10.0,0,92,1,9.2,Punjab
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,Harsh Tyagi,10.0,0,46,0,4.6,Punjab
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,Digvesh Singh Rathi,10.0,0,50,2,5.0,Punjab
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,Ayush Badoni,5.0,0,26,0,5.2,Punjab
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2,Punjab Inning 1,Navdeep Saini,6.0,0,51,0,8.5,Punjab
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Mrinmoy Dutta,10.0,0,64,2,6.4,Odisha
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Ayushman Malakar,7.0,0,49,0,7.0,Odisha
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Akash Sengupta,8.0,0,65,1,8.1,Odisha
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Reshabh Dipak,10.0,0,57,1,5.7,Odisha
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Denish Das,3.0,0,24,0,8.0,Odisha
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Rituraj Biswas,6.0,0,25,1,4.2,Odisha
+3505b936-b928-469b-a045-92a556024068,1,Odisha Inning 1,Amlanjyoti Paresh Das,6.0,1,27,0,4.5,Odisha
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,Rajesh Mohanty,9.0,0,78,0,8.7,Assam
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,Debabrata Pradhan,9.0,1,59,3,6.6,Assam
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,Badal Biswal,9.1,0,49,1,5.3,Assam
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,Sayed Tufayl Ahmad,8.0,0,41,0,5.1,Assam
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,Sambit S Baral,8.0,0,54,1,6.8,Assam
+3505b936-b928-469b-a045-92a556024068,2,Assam Inning 1,Om T Munde,6.0,0,39,1,6.5,Assam
+3c284155-d42a-4387-a46f-cf29fb24ee24,1,Madhya Pradesh Inning 1,Kavuri Saiteja,10.0,1,46,2,4.6,Madhya Pradesh
+3c284155-d42a-4387-a46f-cf29fb24ee24,1,Madhya Pradesh Inning 1,Satyanarayana Raju,10.0,0,52,4,5.2,Madhya Pradesh
+3c284155-d42a-4387-a46f-cf29fb24ee24,1,Madhya Pradesh Inning 1,K S Narasimha Raju,10.0,0,53,1,5.3,Madhya Pradesh
+3c284155-d42a-4387-a46f-cf29fb24ee24,1,Madhya Pradesh Inning 1,Bailapudi Yeswanth,10.0,0,52,0,5.2,Madhya Pradesh
+3c284155-d42a-4387-a46f-cf29fb24ee24,1,Madhya Pradesh Inning 1,Saurabh Kumar,10.0,0,44,0,4.4,Madhya Pradesh
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,Ravi Kiran,10.0,0,50,0,5.0,Andhra
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,Avesh Khan,8.0,0,46,0,5.8,Andhra
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,Arshad Khan,10.0,0,52,3,5.2,Andhra
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,Kumar Kartikeya,8.3,0,52,1,6.1,Andhra
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,Saransh Jain,10.0,0,39,1,3.9,Andhra
+3c284155-d42a-4387-a46f-cf29fb24ee24,2,Andhra Inning 1,Shivang Kumar,3.0,0,20,0,6.7,Andhra
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Adil Ayub Tunda,9.0,0,70,1,7.8,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Gaurav Yadav,9.0,2,51,1,5.7,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Sagar Udeshi,10.0,0,49,1,4.9,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Aman Khan,7.3,0,63,0,8.4,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Shashank Singh,1.3,0,14,0,9.3,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Pugazhendi Akash,3.0,0,17,0,5.7,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,1,Tripura Inning 1,Ankit Sharma,10.0,0,40,3,4.0,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,Abhijit K Sarkar,8.0,2,47,0,5.9,Puducherry
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,Manisankar Murasingh,9.0,0,84,1,9.3,Puducherry
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,Ajay Sarkar,9.0,0,65,1,7.2,Puducherry
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,Chiranjit Paul,9.1,0,67,2,7.3,Puducherry
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,Bikramjit Debnath,7.0,0,44,1,6.3,Puducherry
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2,Puducherry Inning 1,Lakshay Thareja,1.0,0,10,0,10.0,Puducherry
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,Khaleel Ahmed,10.0,0,58,1,5.8,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,Arafat Khan,10.0,1,66,1,6.6,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,Sahil Dhiwan,10.0,0,87,1,8.7,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,Manav Suthar,10.0,0,56,1,5.6,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,Kukna Ajay Singh,7.0,0,55,0,7.9,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,1,maharashtra Inning 1,Anshul Garhwal,3.0,0,15,1,5.0,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",Mukesh Choudhary,9.0,0,49,0,5.4,Rajasthan
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",Pradeep Dadhe,7.0,0,38,2,5.4,Rajasthan
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",Tanay Sanghvi,9.4,3,41,3,4.2,Rajasthan
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",Vicky Ostwal,10.0,1,45,0,4.5,Rajasthan
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",Shamshuzama Kazi,10.0,0,61,3,6.1,Rajasthan
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2,"Maharashtra,Rajasthan Inning 1",Niraj Joshi,3.0,0,17,1,5.7,Rajasthan
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,Ravi Kiran,10.0,1,44,2,4.4,Vidarbha
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,Avesh Khan,10.0,4,52,3,5.2,Vidarbha
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,Saransh Jain,10.0,0,56,1,5.6,Vidarbha
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,Arshad Khan,7.0,0,52,0,7.4,Vidarbha
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,Kumar Kartikeya,10.0,0,51,1,5.1,Vidarbha
+482332c2-749c-4cd8-95fe-5f0347de53fb,1,Vidarbha Inning 1,Shubham Sharma,3.0,0,15,0,5.0,Vidarbha
+482332c2-749c-4cd8-95fe-5f0347de53fb,2,Madhya Pradesh Inning 1,Nachiket Bhute,8.0,1,33,3,4.1,Madhya Pradesh
+482332c2-749c-4cd8-95fe-5f0347de53fb,2,Madhya Pradesh Inning 1,Yash Thakur,8.0,0,39,1,4.9,Madhya Pradesh
+482332c2-749c-4cd8-95fe-5f0347de53fb,2,Madhya Pradesh Inning 1,Darshan Nalkande,10.0,0,50,5,5.0,Madhya Pradesh
+482332c2-749c-4cd8-95fe-5f0347de53fb,2,Madhya Pradesh Inning 1,Yash Kadam,7.0,0,29,0,4.1,Madhya Pradesh
+482332c2-749c-4cd8-95fe-5f0347de53fb,2,Madhya Pradesh Inning 1,Harsh Dubey,9.0,0,39,1,4.3,Madhya Pradesh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,Vasuki Koushik,8.3,0,34,1,4.0,Chhattisgarh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,Ruthvik Naik,9.0,0,48,1,5.3,Chhattisgarh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,Yash Kasvankar,6.0,0,36,1,6.0,Chhattisgarh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,Lalit Yadav,8.0,0,38,2,4.8,Chhattisgarh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,Deepraj Gaonkar,9.0,0,57,2,6.3,Chhattisgarh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,1,chhattisgarh Inning 1,Amulya Pandrekar,7.0,0,33,2,4.7,Chhattisgarh
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Jayant Yadav,10.0,2,30,1,3.0,Goa
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Sourabh Majumdar,9.2,0,45,4,4.8,Goa
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Dev Aditya Singh,2.0,0,10,0,5.0,Goa
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Dharmendrasinh Jadeja,10.0,0,38,2,3.8,Goa
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Ajay Jadav Mandal,8.0,0,42,1,5.2,Goa
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Vikalp Tiwari,4.0,0,20,1,5.0,Goa
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2,"Goa,Chhattisgarh Inning 1",Vijay Yadav Singh,6.0,0,33,1,5.5,Goa
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,Kavuri Saiteja,10.0,1,66,4,6.6,Railways
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,Satyanarayana Raju,10.0,0,52,0,5.2,Railways
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,K S Narasimha Raju,9.0,0,56,1,6.2,Railways
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,Saurabh Kumar,10.0,0,38,1,3.8,Railways
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,Bailapudi Yeswanth,5.0,0,45,0,9.0,Railways
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,1,Railways Inning 1,Maramreddy Hemanth Reddy,6.0,0,24,1,4.0,Railways
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,Rahul Sharma,7.0,1,28,0,4.0,Andhra
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,Jamshed Alam,7.0,0,53,0,7.6,Andhra
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,Zubair Ali khan,8.0,0,55,1,6.9,Andhra
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,Mohit Raut,10.0,0,60,1,6.0,Andhra
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,Arpit Yadav,9.0,0,55,1,6.1,Andhra
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2,Andhra Inning 1,Shivam Chaudhary,7.0,0,30,1,4.3,Andhra
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Abhay Negi,10.0,0,55,2,5.5,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Janmejay Joshi,9.0,0,66,2,7.3,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Devendra Singh Bora,8.0,0,44,1,5.5,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Jagadeesha Suchith,8.0,0,44,0,5.5,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Vaibhav Kandpal,2.0,0,17,0,8.5,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Lakshya Rajesh Raichandani,3.0,0,23,0,7.7,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Anmol Shah,4.0,0,45,0,11.2,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,1,Tamil Nadu Inning 1,Yuvraj Chaudhary,6.0,0,38,2,6.3,Tamil Nadu
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,Gurjapneet Singh,8.0,0,36,1,4.5,Uttarakhand
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,Sonu Yadav,9.0,0,56,2,6.2,Uttarakhand
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,Deepesh Devendran,9.0,0,63,2,7.0,Uttarakhand
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,Varun Chakaravarthy,10.0,0,51,1,5.1,Uttarakhand
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,Ravisrinivasan Sai Kishore,10.0,1,49,2,4.9,Uttarakhand
+5d8d5205-1f13-4586-8845-c1104224a735,2,Uttarakhand Inning 1,Mohamed Ali,4.0,0,24,0,6.0,Uttarakhand
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,Rasikh Salam Dar,5.0,1,27,0,5.4,Bihar
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,Atit Sheth,7.0,1,32,3,4.6,Bihar
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,Safvan Patel,8.0,0,51,0,6.4,Bihar
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,Aryan Chavda,10.0,0,35,3,3.5,Bihar
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,Krunal Pandya,5.3,0,17,2,3.1,Bihar
+666076e8-b6a8-4993-948d-f441a889b177,1,Bihar Inning 1,Priyanshu Moliya,5.0,1,17,1,3.4,Bihar
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,Prashant Singh,3.0,0,27,0,9.0,Baroda
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,Sakib Hussain,6.0,1,27,2,4.5,Baroda
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,Suraj Kashyap,3.3,0,48,0,13.7,Baroda
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,Mayank Kumar,4.0,0,26,0,6.5,Baroda
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,Himanshu Singh,6.0,0,39,2,6.5,Baroda
+666076e8-b6a8-4993-948d-f441a889b177,2,Baroda Inning 1,Vaibhav Sooryavanshi,1.0,0,17,0,17.0,Baroda
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,1,bhutan Inning 1,Imran Khan,4.0,0,16,3,4.0,Bhutan
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,1,bhutan Inning 1,Amaish Rana,4.0,0,27,3,6.8,Bhutan
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,1,bhutan Inning 1,Imran Anwar,4.0,0,13,1,3.2,Bhutan
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,1,bhutan Inning 1,Asif Mohammad Ibrahim Shaikh,4.0,0,26,1,6.5,Bhutan
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,1,bhutan Inning 1,Asif Javed Basher Ahmed,3.4,0,18,2,4.9,Bhutan
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",Tashi Phuntsho,4.0,0,14,2,3.5,Bahrain
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",Gakul Ghalley,4.0,0,25,1,6.2,Bahrain
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",Namgay Thinley,4.0,0,19,1,4.8,Bahrain
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",Sonam Yeshey,4.0,0,28,2,7.0,Bahrain
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",Tashi Chopel,2.0,0,11,1,5.5,Bahrain
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2,"Bahrain,Bhutan Inning 1",Ugyen Dorji,1.1,0,11,0,9.4,Bahrain
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,Arzan Nagwaswalla,9.0,1,51,3,5.7,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,Ravi Bishnoi,10.0,1,30,2,3.0,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,Chintan Gaja,7.0,1,48,0,6.9,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,Axar Patel,7.0,1,45,0,6.4,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,Japagnya Bhatt,9.0,0,43,3,4.8,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,1,Saurashtra Inning 1,Vishal Jayswal,8.0,0,53,1,6.6,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,Chetan Sakariya,9.0,0,66,1,7.3,Gujarat
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,Chirag Jani,8.0,0,42,2,5.2,Gujarat
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,Ankur Panwar,8.1,0,57,2,7.0,Gujarat
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,Parth Bhut,8.0,0,64,1,8.0,Gujarat
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,Pranav Karia,6.0,0,34,0,5.7,Gujarat
+74e03302-46a4-4ab3-9142-b2743d8d429b,2,Gujarat Inning 1,Prerak Mankad,5.0,0,26,0,5.2,Gujarat
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Tashi Phuntsho,3.0,0,36,1,12.0,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Tashi Chopel,3.0,0,22,1,7.3,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Namgay Thinley,4.0,1,10,1,2.5,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Sonam Yeshey,4.0,0,29,3,7.2,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Tashi Dorji,1.0,0,24,0,24.0,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Anand Mongar,2.0,0,24,0,12.0,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,1,Maldives Inning 1,Gakul Ghalley,3.0,0,30,1,10.0,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,Leem Shafeeq,4.0,1,25,1,6.2,Bhutan
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,Sheraz Iqbal,3.2,1,12,3,3.6,Bhutan
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,Prageeth Gunathilake,4.0,0,33,1,8.2,Bhutan
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,Abdulla Ibrahim Mabsar,1.0,0,14,0,14.0,Bhutan
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,Ibrahim Rizan,4.0,0,26,3,6.5,Bhutan
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2,Bhutan Inning 1,Wedage Malinda,3.0,0,38,2,12.7,Bhutan
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,Leem Shafeeq,4.0,0,30,1,7.5,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,Sheraz Iqbal,4.0,0,48,0,12.0,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,Ibrahim Rizan,2.0,0,25,0,12.5,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,Prageeth Gunathilake,4.0,0,29,0,7.2,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,Wedage Malinda,4.0,0,21,2,5.2,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,1,Bahrain Inning 1,Abdulla Ibrahim Mabsar,2.0,0,21,0,10.5,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,Imran Khan,3.4,0,24,3,6.5,Maldives
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,Amaish Rana,3.0,0,29,0,9.7,Maldives
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,Imran Anwar,3.0,0,26,1,8.7,Maldives
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,Asif Javed Basher Ahmed,4.0,0,27,0,6.8,Maldives
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,Asif Mohammad Ibrahim Shaikh,4.0,0,41,2,10.2,Maldives
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2,Maldives Inning 1,Asif Ali,2.0,0,19,3,9.5,Maldives
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,Jagjit Singh,10.0,0,56,2,5.6,Himachal Pradesh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,Mandeep Singh,9.0,1,44,2,4.9,Himachal Pradesh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,Chiragvir Dhindsa,10.0,0,46,1,4.6,Himachal Pradesh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,Raj Bawa,3.0,0,17,0,5.7,Himachal Pradesh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,Shivam Bhambri,8.0,0,38,1,4.8,Himachal Pradesh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,1,himachal pradesh Inning 1,Nishunk Birla,9.0,0,40,3,4.4,Himachal Pradesh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",Vipin Sharma,6.0,0,43,0,7.2,Chandigarh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",Rohit Kumar,7.0,0,37,3,5.3,Chandigarh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",Arpit Guleria,5.0,0,34,0,6.8,Chandigarh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",Mukul Negi,10.0,0,37,0,3.7,Chandigarh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",Aryaman Singh Dhaliwal,7.0,0,39,1,5.6,Chandigarh
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2,"Himachal Pradesh,Chandigarh Inning 1",Akash Vasisht,8.0,0,51,0,6.4,Chandigarh
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Sushant Mishra,7.5,1,30,4,3.8,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Shubham Kumar Singh,7.0,0,32,3,4.6,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Harsh Raj Harendrakumar,9.0,0,40,2,4.4,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Shubh Sharma,5.0,0,17,0,3.4,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Anukul Roy,8.0,1,33,0,4.1,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Utkarsh Singh,5.0,0,21,1,4.2,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,1,Haryana Inning 1,Md Kounain Quraishi,1.0,0,9,0,9.0,Haryana
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2,Jharkhand Inning 1,Anshul Kamboj,8.0,0,40,1,5.0,Jharkhand
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2,Jharkhand Inning 1,Sumit Kumar,6.0,0,37,1,6.2,Jharkhand
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2,Jharkhand Inning 1,Ganesh Suthar,9.3,0,47,1,4.9,Jharkhand
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2,Jharkhand Inning 1,Yuzvendra Chahal,10.0,0,53,1,5.3,Jharkhand
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2,Jharkhand Inning 1,Kanishk Chouhan,5.0,0,17,0,3.4,Jharkhand
+8c216e3d-591f-4320-a462-7286529bb982,1,bahrain Inning 1,Tashi Phuntsho,4.0,0,30,0,7.5,Bahrain
+8c216e3d-591f-4320-a462-7286529bb982,1,bahrain Inning 1,Gakul Ghalley,4.0,0,42,2,10.5,Bahrain
+8c216e3d-591f-4320-a462-7286529bb982,1,bahrain Inning 1,Tashi Chopel,4.0,0,50,0,12.5,Bahrain
+8c216e3d-591f-4320-a462-7286529bb982,1,bahrain Inning 1,Namgay Thinley,4.0,0,17,1,4.2,Bahrain
+8c216e3d-591f-4320-a462-7286529bb982,1,bahrain Inning 1,Sonam Yeshey,4.0,0,29,1,7.2,Bahrain
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Imran Khan,4.0,0,15,2,3.8,Bhutan
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Amaish Rana,2.0,0,19,1,9.5,Bhutan
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Imran Anwar,2.0,0,7,1,3.5,Bhutan
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Asif Mohammad Ibrahim Shaikh,4.0,0,34,1,8.5,Bhutan
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Asif Javed Basher Ahmed,4.0,0,17,1,4.2,Bhutan
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Asif Ali,2.0,0,10,0,5.0,Bhutan
+8c216e3d-591f-4320-a462-7286529bb982,2,"Bhutan,Bahrain Inning 1",Prashant Kurup,2.0,0,17,0,8.5,Bhutan
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,Chetan Sakariya,10.0,0,51,2,5.1,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,Chirag Jani,10.0,1,51,2,5.1,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,Ankur Panwar,10.0,0,42,1,4.2,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,Prerak Mankad,4.0,0,37,0,9.2,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,Parth Bhut,7.0,0,40,1,5.7,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,1,Jharkhand Inning 1,Pranav Karia,9.0,0,59,0,6.6,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Sushant Mishra,9.0,0,54,1,6.0,Saurashtra
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Shubham Kumar Singh,9.2,1,51,1,5.5,Saurashtra
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Harsh Raj Harendrakumar,9.0,0,47,2,5.2,Saurashtra
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Utkarsh Singh,5.0,0,28,0,5.6,Saurashtra
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Anukul Roy,9.0,0,68,0,7.6,Saurashtra
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Amit Kumar,4.0,0,28,0,7.0,Saurashtra
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2,Saurashtra Inning 1,Md Kounain Quraishi,2.0,0,13,0,6.5,Saurashtra
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Auqib Nabi,10.0,1,75,0,7.5,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Sunil Kumar P,8.0,0,92,1,11.5,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Umran Malik,8.0,0,70,1,8.8,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Sahil Lotra,10.0,0,54,1,5.4,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Vanshaj Sharma,9.0,0,79,1,8.8,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Abdul Samad Stanikzai,3.0,0,22,1,7.3,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,1,Gujarat Inning 1,Shubham Khajuria,2.0,0,19,0,9.5,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Arzan Nagwaswalla,7.0,0,41,2,5.9,Jammu and Kashmir
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Chintan Gaja,5.5,1,47,1,8.1,Jammu and Kashmir
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Japagnya Bhatt,6.0,0,42,1,7.0,Jammu and Kashmir
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Axar Patel,6.0,0,24,0,4.0,Jammu and Kashmir
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Ravi Bishnoi,10.0,0,61,3,6.1,Jammu and Kashmir
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Aarya Desai,2.0,0,17,0,8.5,Jammu and Kashmir
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2,Jammu and Kashmir Inning 1,Vishal Jayswal,10.0,2,58,3,5.8,Jammu and Kashmir
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Sachidanand Pandey,9.0,1,74,1,8.2,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Mohit kumar,8.0,0,69,1,8.6,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Poonam Poonia,10.0,0,54,2,5.4,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Pulkit Narang,10.0,0,62,1,6.2,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Arjun Sharma,10.0,0,68,2,6.8,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Vineet Dhankhar,2.0,0,19,0,9.5,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,1,Hyderabad Inning 1,Suraj Vashisht,1.0,0,12,0,12.0,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Chinntla Rakshan Readdi,5.0,2,12,2,2.4,Services
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Ajay Dev Goud,7.0,1,17,1,2.4,Services
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Saranu Nishanth,10.0,0,72,1,7.2,Services
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Anikethreddy,10.0,0,43,1,4.3,Services
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Nitin Sai Yadav,10.0,0,31,3,3.1,Services
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Tilak Varma,2.0,0,15,0,7.5,Services
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2,Services Inning 1,Kodimela Himateja,5.0,0,17,1,3.4,Services
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,Shardul Thakur,10.0,1,37,2,3.7,Jammu and Kashmir
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,Tushar Deshpande,6.0,0,32,0,5.3,Jammu and Kashmir
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,Shivam Dube,8.2,0,49,3,5.9,Jammu and Kashmir
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,Shams Mulani,8.0,0,27,1,3.4,Jammu and Kashmir
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,Musheer Khan,7.0,0,36,1,5.1,Jammu and Kashmir
+c01bee15-ee17-456a-bf86-f90fccff1422,1,Jammu and Kashmir Inning 1,Tanush Kotian,7.0,0,23,1,3.3,Jammu and Kashmir
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,Pavan Raj,7.0,1,30,0,4.3,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,Nikhil Muraleedharan,6.0,0,14,1,2.3,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,Sijomon Joseph,6.2,0,37,3,5.8,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,Akhil Scaria,6.0,0,29,1,4.8,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,Jalaj Saxena,10.0,1,31,2,3.1,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,1,uttar pradesh Inning 1,Karthik B Nair,5.0,0,29,0,5.8,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Bhuvneshwar Kumar,10.0,1,21,3,2.1,Kerala
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Karan Choudhary,4.0,0,17,0,4.2,Kerala
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Kartik Yadav,9.0,2,32,2,3.6,Kerala
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Vipraj Nigam,8.0,0,36,1,4.5,Kerala
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Karan Sharma,10.0,2,28,0,2.8,Kerala
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Kartik Tyagi,7.3,1,32,1,4.3,Kerala
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2,"Uttar Pradesh,Kerala Inning 1",Rinku Singh,1.0,0,6,0,6.0,Kerala
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,Anshul Kamboj,10.0,0,58,5,5.8,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,Sumit Kumar,8.0,1,38,1,4.8,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,Ganesh Suthar,10.0,0,58,1,5.8,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,Kanishk Chouhan,10.0,0,35,0,3.5,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,Yuzvendra Chahal,10.0,0,76,2,7.6,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,1,Hyderabad Inning 1,Ankit Kumar,2.0,0,13,0,6.5,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Chinntla Rakshan Readdi,10.0,2,59,0,5.9,Haryana
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Ajay Dev Goud,10.0,0,57,3,5.7,Haryana
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Telukupalli Ravi Teja,5.0,0,24,1,4.8,Haryana
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Anikethreddy,10.0,1,48,2,4.8,Haryana
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Nitin Sai Yadav,10.0,0,50,1,5.0,Haryana
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Tilak Varma,2.0,0,15,0,7.5,Haryana
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2,Haryana Inning 1,Kodimela Himateja,3.0,0,26,1,8.7,Haryana
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,Prasidh Krishna,10.0,0,42,2,4.2,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,Abhilash Shetty,9.0,1,82,2,9.1,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,Manvanth Kumar L,8.0,0,83,2,10.4,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,Shreesha Achar,7.0,0,42,1,6.0,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,Shreyas Gopal,6.0,0,53,0,8.8,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,1,Bengal Inning 1,Nikin Jose,10.0,0,48,0,4.8,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,Mohammed Shami,10.0,1,58,1,5.8,Karnataka
+eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,Akash Deep,9.0,0,73,3,8.1,Karnataka
+eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,Mukesh Kumar,10.0,0,67,3,6.7,Karnataka
+eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,Shahbaz Ahmed,10.0,0,69,0,6.9,Karnataka
+eb4c043c-0b03-4556-b755-eda29539ecc5,2,Karnataka Inning 1,Aamir Gani,10.0,0,78,1,7.8,Karnataka

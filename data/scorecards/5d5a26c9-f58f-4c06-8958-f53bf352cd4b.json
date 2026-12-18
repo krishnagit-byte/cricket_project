@@ -1,0 +1,690 @@
+{
+  "collected_at": "2026-12-17T21:44:48+00:00",
+  "timestamp": 1797543888224,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "5d5a26c9-f58f-4c06-8958-f53bf352cd4b",
+      "name": "Railways vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Andhra won by 6 wkts",
+      "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Railways",
+        "Andhra"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andhra",
+          "shortname": "AP",
+          "img": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=48"
+        },
+        {
+          "name": "Railways",
+          "shortname": "RLYS",
+          "img": "https://g.cricapi.com/iapi/75-637897802979231020.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 282,
+          "w": 8,
+          "o": 50,
+          "inning": "Railways Inning 1"
+        },
+        {
+          "r": 285,
+          "w": 4,
+          "o": 48,
+          "inning": "Andhra Inning 1"
+        }
+      ],
+      "tossWinner": "andhra",
+      "tossChoice": "bowl",
+      "matchWinner": "Andhra",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "cbea27f1-946b-47df-93b4-59d309c70656",
+                "name": "Sahab Yuvraj",
+                "cricbuzz_id": "52460"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "f4b59fe0-71cd-4a07-b404-241cf1437b84",
+                "name": "Saurabh Kumar",
+                "cricbuzz_id": "1482990"
+              },
+              "catcher": {
+                "id": "9e7582d3-628c-4a20-ba3f-5c0a920a9491",
+                "name": "CR Gnaneshwar",
+                "cricbuzz_id": "14496"
+              },
+              "dismissal-text": "c CR Gnaneshwar b Saurabh Kumar",
+              "r": 18,
+              "b": 34,
+              "4s": 4,
+              "6s": 0,
+              "sr": 52.94
+            },
+            {
+              "batsman": {
+                "id": "164fe411-ff9a-45fa-8e70-8869a92af7b4",
+                "name": "Jayant Lakhan",
+                "cricbuzz_id": "1482681"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "d6fb8797-8fae-43b4-ada0-307e2d969720",
+                "name": "K S Narasimha Raju",
+                "cricbuzz_id": "1460142"
+              },
+              "catcher": {
+                "id": "9e7582d3-628c-4a20-ba3f-5c0a920a9491",
+                "name": "CR Gnaneshwar",
+                "cricbuzz_id": "14496"
+              },
+              "dismissal-text": "c CR Gnaneshwar b K S Narasimha Raju",
+              "r": 103,
+              "b": 111,
+              "4s": 8,
+              "6s": 3,
+              "sr": 92.79
+            },
+            {
+              "batsman": {
+                "id": "2359c1e1-dbd7-4299-ad06-8c20927e1b2c",
+                "name": "Eshaan Goyal",
+                "cricbuzz_id": "1480101"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "catcher": {
+                "id": "4f95ebbb-226b-4bef-bd2c-02daec890ba4",
+                "name": "Shaik Rasheed",
+                "cricbuzz_id": "22571"
+              },
+              "dismissal-text": "c Shaik Rasheed b Kavuri Saiteja",
+              "r": 9,
+              "b": 20,
+              "4s": 0,
+              "6s": 0,
+              "sr": 45
+            },
+            {
+              "batsman": {
+                "id": "33fb04f5-b57f-4609-9ed5-c83811932c65",
+                "name": "Suraj Ahuja",
+                "cricbuzz_id": "14590"
+              },
+              "dismissal": "runout",
+              "bowler": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "catcher": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "dismissal-text": "run out (Kavuri Saiteja)",
+              "r": 23,
+              "b": 16,
+              "4s": 4,
+              "6s": 0,
+              "sr": 143.75
+            },
+            {
+              "batsman": {
+                "id": "5bfb950e-5ce5-4227-8dfd-2f6850897096",
+                "name": "Ravi Roshan Singh",
+                "cricbuzz_id": "1455548"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "42232858-d248-41d2-8fa4-3199c148a1d8",
+                "name": "Maramreddy Hemanth Reddy",
+                "cricbuzz_id": "51501"
+              },
+              "catcher": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "dismissal-text": "c Kavuri Saiteja b Maramreddy Hemanth Reddy",
+              "r": 8,
+              "b": 12,
+              "4s": 0,
+              "6s": 0,
+              "sr": 66.67
+            },
+            {
+              "batsman": {
+                "id": "80b76390-b3fc-4dec-859f-7d8b12cbcaef",
+                "name": "Shivam Chaudhary",
+                "cricbuzz_id": "10335"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "dismissal-text": "b Kavuri Saiteja",
+              "r": 33,
+              "b": 47,
+              "4s": 2,
+              "6s": 0,
+              "sr": 70.21
+            },
+            {
+              "batsman": {
+                "id": "2245ecc9-a56a-466f-9acf-2cfea7a80c34",
+                "name": "Zubair Ali khan",
+                "cricbuzz_id": "49403"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "catcher": {
+                "id": "42232858-d248-41d2-8fa4-3199c148a1d8",
+                "name": "Maramreddy Hemanth Reddy",
+                "cricbuzz_id": "51501"
+              },
+              "dismissal-text": "c Maramreddy Hemanth Reddy b Kavuri Saiteja",
+              "r": 23,
+              "b": 23,
+              "4s": 3,
+              "6s": 0,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "169e3a02-4bd0-4a12-a235-8cae129224af",
+                "name": "Mohit Raut",
+                "cricbuzz_id": "18908"
+              },
+              "dismissal-text": "not out",
+              "r": 45,
+              "b": 23,
+              "4s": 3,
+              "6s": 3,
+              "sr": 195.65
+            },
+            {
+              "batsman": {
+                "id": "ed06f46b-dedb-4990-9b10-7f99b9c3c616",
+                "name": "Arpit Yadav",
+                "cricbuzz_id": "1486305"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "catcher": {
+                "id": "063d3634-1131-41e9-9023-eceb349da292",
+                "name": "Penmetsa Panduranga Raju",
+                "cricbuzz_id": "1459617"
+              },
+              "dismissal-text": "c Penmetsa Panduranga Raju b Kavuri Saiteja",
+              "r": 5,
+              "b": 9,
+              "4s": 0,
+              "6s": 0,
+              "sr": 55.56
+            },
+            {
+              "batsman": {
+                "id": "4db801ba-2dcc-42d3-9356-423592057a8c",
+                "name": "Rahul Sharma",
+                "cricbuzz_id": "1460476"
+              },
+              "dismissal-text": "not out",
+              "r": 1,
+              "b": 5,
+              "4s": 0,
+              "6s": 0,
+              "sr": 20
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "o": 10,
+              "m": 1,
+              "r": 66,
+              "w": 4,
+              "nb": 0,
+              "wd": 2,
+              "eco": 6.6
+            },
+            {
+              "bowler": {
+                "id": "9f98de11-7764-4394-93e3-89f8c05ad378",
+                "name": "Satyanarayana Raju",
+                "cricbuzz_id": "1431171"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 52,
+              "w": 0,
+              "nb": 0,
+              "wd": 5,
+              "eco": 5.2
+            },
+            {
+              "bowler": {
+                "id": "d6fb8797-8fae-43b4-ada0-307e2d969720",
+                "name": "K S Narasimha Raju",
+                "cricbuzz_id": "1460142"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 56,
+              "w": 1,
+              "nb": 0,
+              "wd": 5,
+              "eco": 6.2
+            },
+            {
+              "bowler": {
+                "id": "f4b59fe0-71cd-4a07-b404-241cf1437b84",
+                "name": "Saurabh Kumar",
+                "cricbuzz_id": "1482990"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 38,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.8
+            },
+            {
+              "bowler": {
+                "id": "4634b312-323f-47f2-9999-c2cbe203309f",
+                "name": "Bailapudi Yeswanth",
+                "cricbuzz_id": "1447057"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 45,
+              "w": 0,
+              "nb": 0,
+              "wd": 1,
+              "eco": 9
+            },
+            {
+              "bowler": {
+                "id": "42232858-d248-41d2-8fa4-3199c148a1d8",
+                "name": "Maramreddy Hemanth Reddy",
+                "cricbuzz_id": "51501"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 24,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "9e7582d3-628c-4a20-ba3f-5c0a920a9491",
+                "name": "CR Gnaneshwar",
+                "cricbuzz_id": "14496"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "4f95ebbb-226b-4bef-bd2c-02daec890ba4",
+                "name": "Shaik Rasheed",
+                "cricbuzz_id": "22571"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "a61e49d4-b888-4aa1-97d3-6487e83330b7",
+                "name": "Kavuri Saiteja",
+                "cricbuzz_id": "22376"
+              },
+              "stumped": 0,
+              "runout": 1,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1
+            },
+            {
+              "catcher": {
+                "id": "42232858-d248-41d2-8fa4-3199c148a1d8",
+                "name": "Maramreddy Hemanth Reddy",
+                "cricbuzz_id": "51501"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "063d3634-1131-41e9-9023-eceb349da292",
+                "name": "Penmetsa Panduranga Raju",
+                "cricbuzz_id": "1459617"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Railways Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "9e7582d3-628c-4a20-ba3f-5c0a920a9491",
+                "name": "CR Gnaneshwar",
+                "cricbuzz_id": "14496"
+              },
+              "dismissal": "cb",
+              "bowler": {
+                "id": "2245ecc9-a56a-466f-9acf-2cfea7a80c34",
+                "name": "Zubair Ali khan",
+                "cricbuzz_id": "49403"
+              },
+              "dismissal-text": "c and b Zubair Ali",
+              "r": 19,
+              "b": 22,
+              "4s": 3,
+              "6s": 0,
+              "sr": 86.36
+            },
+            {
+              "batsman": {
+                "id": "42232858-d248-41d2-8fa4-3199c148a1d8",
+                "name": "Maramreddy Hemanth Reddy",
+                "cricbuzz_id": "51501"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "ed06f46b-dedb-4990-9b10-7f99b9c3c616",
+                "name": "Arpit Yadav",
+                "cricbuzz_id": "1486305"
+              },
+              "catcher": {
+                "id": "2245ecc9-a56a-466f-9acf-2cfea7a80c34",
+                "name": "Zubair Ali khan",
+                "cricbuzz_id": "49403"
+              },
+              "dismissal-text": "c Zubair Ali b Arpit Yadav",
+              "r": 61,
+              "b": 69,
+              "4s": 4,
+              "6s": 2,
+              "sr": 88.41
+            },
+            {
+              "batsman": {
+                "id": "4f95ebbb-226b-4bef-bd2c-02daec890ba4",
+                "name": "Shaik Rasheed",
+                "cricbuzz_id": "22571"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "169e3a02-4bd0-4a12-a235-8cae129224af",
+                "name": "Mohit Raut",
+                "cricbuzz_id": "18908"
+              },
+              "catcher": {
+                "id": "164fe411-ff9a-45fa-8e70-8869a92af7b4",
+                "name": "Jayant Lakhan",
+                "cricbuzz_id": "1482681"
+              },
+              "dismissal-text": "c Jayant Lakhan b Mohit Raut",
+              "r": 86,
+              "b": 90,
+              "4s": 5,
+              "6s": 1,
+              "sr": 95.56
+            },
+            {
+              "batsman": {
+                "id": "063d3634-1131-41e9-9023-eceb349da292",
+                "name": "Penmetsa Panduranga Raju",
+                "cricbuzz_id": "1459617"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "80b76390-b3fc-4dec-859f-7d8b12cbcaef",
+                "name": "Shivam Chaudhary",
+                "cricbuzz_id": "10335"
+              },
+              "catcher": {
+                "id": "98179639-9561-4d3c-989b-a5d78cd43d56",
+                "name": "Jamshed Alam",
+                "cricbuzz_id": "1472615"
+              },
+              "dismissal-text": "c Jamshed Alam b Shivam Chaudhary",
+              "r": 49,
+              "b": 63,
+              "4s": 4,
+              "6s": 1,
+              "sr": 77.78
+            },
+            {
+              "batsman": {
+                "id": "8d6ec562-42ab-4822-8096-c55eaccb01db",
+                "name": "Ricky Bhui",
+                "cricbuzz_id": "9425"
+              },
+              "dismissal-text": "not out",
+              "r": 47,
+              "b": 33,
+              "4s": 5,
+              "6s": 1,
+              "sr": 142.42
+            },
+            {
+              "batsman": {
+                "id": "0251f2d3-cf00-47dd-a1d1-8ba25424eeb7",
+                "name": "Ashwin Hebbar",
+                "cricbuzz_id": "10254"
+              },
+              "dismissal-text": "not out",
+              "r": 14,
+              "b": 11,
+              "4s": 2,
+              "6s": 0,
+              "sr": 127.27
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "4db801ba-2dcc-42d3-9356-423592057a8c",
+                "name": "Rahul Sharma",
+                "cricbuzz_id": "1460476"
+              },
+              "o": 7,
+              "m": 1,
+              "r": 28,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4
+            },
+            {
+              "bowler": {
+                "id": "98179639-9561-4d3c-989b-a5d78cd43d56",
+                "name": "Jamshed Alam",
+                "cricbuzz_id": "1472615"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 53,
+              "w": 0,
+              "nb": 0,
+              "wd": 3,
+              "eco": 7.6
+            },
+            {
+              "bowler": {
+                "id": "2245ecc9-a56a-466f-9acf-2cfea7a80c34",
+                "name": "Zubair Ali khan",
+                "cricbuzz_id": "49403"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 55,
+              "w": 1,
+              "nb": 0,
+              "wd": 2,
+              "eco": 6.9
+            },
+            {
+              "bowler": {
+                "id": "169e3a02-4bd0-4a12-a235-8cae129224af",
+                "name": "Mohit Raut",
+                "cricbuzz_id": "18908"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 60,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6
+            },
+            {
+              "bowler": {
+                "id": "ed06f46b-dedb-4990-9b10-7f99b9c3c616",
+                "name": "Arpit Yadav",
+                "cricbuzz_id": "1486305"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 55,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.1
+            },
+            {
+              "bowler": {
+                "id": "80b76390-b3fc-4dec-859f-7d8b12cbcaef",
+                "name": "Shivam Chaudhary",
+                "cricbuzz_id": "10335"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 30,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.3
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "2245ecc9-a56a-466f-9acf-2cfea7a80c34",
+                "name": "Zubair Ali khan",
+                "cricbuzz_id": "49403"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 1,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "164fe411-ff9a-45fa-8e70-8869a92af7b4",
+                "name": "Jayant Lakhan",
+                "cricbuzz_id": "1482681"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "98179639-9561-4d3c-989b-a5d78cd43d56",
+                "name": "Jamshed Alam",
+                "cricbuzz_id": "1472615"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Andhra Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 21,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 12,
+      "queryTime": 23.5409,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

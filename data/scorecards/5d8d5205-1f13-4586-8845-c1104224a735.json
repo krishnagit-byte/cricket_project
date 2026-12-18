@@ -1,0 +1,819 @@
+{
+  "collected_at": "2026-12-17T21:44:46+00:00",
+  "timestamp": 1797543886872,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "5d8d5205-1f13-4586-8845-c1104224a735",
+      "name": "Uttarakhand vs Tamil Nadu, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Tamil Nadu won by 42 runs",
+      "venue": "Niranjan Shah Stadium C, Rajkot",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Uttarakhand",
+        "Tamil Nadu"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tamil Nadu",
+          "shortname": "TN",
+          "img": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=48"
+        },
+        {
+          "name": "Uttarakhand",
+          "shortname": "UTK",
+          "img": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 332,
+          "w": 7,
+          "o": 50,
+          "inning": "Tamil Nadu Inning 1"
+        },
+        {
+          "r": 290,
+          "w": 8,
+          "o": 50,
+          "inning": "Uttarakhand Inning 1"
+        }
+      ],
+      "tossWinner": "uttarakhand",
+      "tossChoice": "bowl",
+      "matchWinner": "Tamil Nadu",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "79f582a1-f5ab-4d30-8f5f-b05d4143608c",
+                "name": "Sai Sudharsan",
+                "cricbuzz_id": "13866"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a44f30b5-77e9-4303-b99f-5dc9f3654340",
+                "name": "Janmejay Joshi",
+                "cricbuzz_id": "1463636"
+              },
+              "catcher": {
+                "id": "6dcf294f-5c5e-452e-a095-53d5d1a4175a",
+                "name": "Lakshya Rajesh Raichandani",
+                "cricbuzz_id": "1464970"
+              },
+              "dismissal-text": "c Lakshya Raichandani b Janmejay Joshi",
+              "r": 84,
+              "b": 84,
+              "4s": 9,
+              "6s": 2,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "4e423219-1a5c-44e3-9e66-68ac97947ba7",
+                "name": "Narayan Jagadeesan",
+                "cricbuzz_id": "11675"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "080ef27d-d01c-4420-9c06-9123796e233a",
+                "name": "Yuvraj Chaudhary",
+                "cricbuzz_id": "14693"
+              },
+              "catcher": {
+                "id": "359efdc1-4213-4aa3-b846-7578b0c1ccd2",
+                "name": "Kunal Chandela",
+                "cricbuzz_id": "13111"
+              },
+              "dismissal-text": "c Kunal Chandela b Yuvraj Chaudhary",
+              "r": 124,
+              "b": 106,
+              "4s": 6,
+              "6s": 5,
+              "sr": 116.98
+            },
+            {
+              "batsman": {
+                "id": "6576ce85-6aaa-48ce-afc6-69559f88f083",
+                "name": "Balasubramaniam Sachin",
+                "cricbuzz_id": "46559"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "02e4c24f-0ae8-45c0-8124-0137b19254f5",
+                "name": "Devendra Singh Bora",
+                "cricbuzz_id": "53492"
+              },
+              "catcher": {
+                "id": "4a16a3c6-69c1-45fd-9211-7877b3a2be55",
+                "name": "Saurabh Rawat",
+                "cricbuzz_id": "11836"
+              },
+              "dismissal-text": "c Saurabh Rawat b Devendra Singh Bora",
+              "r": 37,
+              "b": 35,
+              "4s": 4,
+              "6s": 1,
+              "sr": 105.71
+            },
+            {
+              "batsman": {
+                "id": "92272f2e-18d9-49e4-9b9e-34e1ab308731",
+                "name": "Andre Siddarth C",
+                "cricbuzz_id": "1427488"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "73a7611c-748d-4150-801d-23829859ccf6",
+                "name": "Abhay Negi",
+                "cricbuzz_id": "14128"
+              },
+              "catcher": {
+                "id": "4a16a3c6-69c1-45fd-9211-7877b3a2be55",
+                "name": "Saurabh Rawat",
+                "cricbuzz_id": "11836"
+              },
+              "dismissal-text": "c Saurabh Rawat b Abhay Negi",
+              "r": 28,
+              "b": 30,
+              "4s": 2,
+              "6s": 0,
+              "sr": 93.33
+            },
+            {
+              "batsman": {
+                "id": "20232875-9614-48f2-810b-b97c4213b145",
+                "name": "Pradosh Ranjan Paul",
+                "cricbuzz_id": "12929"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "a44f30b5-77e9-4303-b99f-5dc9f3654340",
+                "name": "Janmejay Joshi",
+                "cricbuzz_id": "1463636"
+              },
+              "catcher": {
+                "id": "4a16a3c6-69c1-45fd-9211-7877b3a2be55",
+                "name": "Saurabh Rawat",
+                "cricbuzz_id": "11836"
+              },
+              "dismissal-text": "c Saurabh Rawat b Janmejay Joshi",
+              "r": 15,
+              "b": 19,
+              "4s": 0,
+              "6s": 0,
+              "sr": 78.95
+            },
+            {
+              "batsman": {
+                "id": "90531987-b834-4381-93a1-3c1b88b719b1",
+                "name": "Mohamed Ali",
+                "cricbuzz_id": "46247"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "080ef27d-d01c-4420-9c06-9123796e233a",
+                "name": "Yuvraj Chaudhary",
+                "cricbuzz_id": "14693"
+              },
+              "dismissal-text": "b Yuvraj Chaudhary",
+              "r": 15,
+              "b": 13,
+              "4s": 0,
+              "6s": 1,
+              "sr": 115.38
+            },
+            {
+              "batsman": {
+                "id": "c60be2df-3efb-494a-a887-f137744d5702",
+                "name": "Sonu Yadav",
+                "cricbuzz_id": "11641"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "73a7611c-748d-4150-801d-23829859ccf6",
+                "name": "Abhay Negi",
+                "cricbuzz_id": "14128"
+              },
+              "dismissal-text": "b Abhay Negi",
+              "r": 2,
+              "b": 4,
+              "4s": 0,
+              "6s": 0,
+              "sr": 50
+            },
+            {
+              "batsman": {
+                "id": "7d6bbd6c-c5bb-4e1c-9374-aaa829e77611",
+                "name": "Ravisrinivasan Sai Kishore",
+                "cricbuzz_id": "11595"
+              },
+              "dismissal-text": "not out",
+              "r": 22,
+              "b": 10,
+              "4s": 2,
+              "6s": 1,
+              "sr": 220
+            },
+            {
+              "batsman": {
+                "id": "9de78347-d95d-4b85-9acc-aaf57b95f65e",
+                "name": "Deepesh Devendran",
+                "cricbuzz_id": "1453151"
+              },
+              "dismissal-text": "not out",
+              "r": 1,
+              "b": 1,
+              "4s": 0,
+              "6s": 0,
+              "sr": 100
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "73a7611c-748d-4150-801d-23829859ccf6",
+                "name": "Abhay Negi",
+                "cricbuzz_id": "14128"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 55,
+              "w": 2,
+              "nb": 2,
+              "wd": 1,
+              "eco": 5.5
+            },
+            {
+              "bowler": {
+                "id": "a44f30b5-77e9-4303-b99f-5dc9f3654340",
+                "name": "Janmejay Joshi",
+                "cricbuzz_id": "1463636"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 66,
+              "w": 2,
+              "nb": 0,
+              "wd": 1,
+              "eco": 7.3
+            },
+            {
+              "bowler": {
+                "id": "02e4c24f-0ae8-45c0-8124-0137b19254f5",
+                "name": "Devendra Singh Bora",
+                "cricbuzz_id": "53492"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 44,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.5
+            },
+            {
+              "bowler": {
+                "id": "5a00067d-a853-476d-9cac-44e2b7ad14a6",
+                "name": "Jagadeesha Suchith",
+                "cricbuzz_id": "10357"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 44,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.5
+            },
+            {
+              "bowler": {
+                "id": "e82e724e-cea8-4837-8a0b-f69a111db197",
+                "name": "Vaibhav Kandpal",
+                "cricbuzz_id": "14593"
+              },
+              "o": 2,
+              "m": 0,
+              "r": 17,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 8.5
+            },
+            {
+              "bowler": {
+                "id": "6dcf294f-5c5e-452e-a095-53d5d1a4175a",
+                "name": "Lakshya Rajesh Raichandani",
+                "cricbuzz_id": "1464970"
+              },
+              "o": 3,
+              "m": 0,
+              "r": 23,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 7.7
+            },
+            {
+              "bowler": {
+                "id": "578cd3ab-fc80-44ac-8450-bd029c349ac1",
+                "name": "Anmol Shah",
+                "cricbuzz_id": "1485360"
+              },
+              "o": 4,
+              "m": 0,
+              "r": 45,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 11.2
+            },
+            {
+              "bowler": {
+                "id": "080ef27d-d01c-4420-9c06-9123796e233a",
+                "name": "Yuvraj Chaudhary",
+                "cricbuzz_id": "14693"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 38,
+              "w": 2,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6.3
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "6dcf294f-5c5e-452e-a095-53d5d1a4175a",
+                "name": "Lakshya Rajesh Raichandani",
+                "cricbuzz_id": "1464970"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "359efdc1-4213-4aa3-b846-7578b0c1ccd2",
+                "name": "Kunal Chandela",
+                "cricbuzz_id": "13111"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "4a16a3c6-69c1-45fd-9211-7877b3a2be55",
+                "name": "Saurabh Rawat",
+                "cricbuzz_id": "11836"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 3,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "080ef27d-d01c-4420-9c06-9123796e233a",
+                "name": "Yuvraj Chaudhary",
+                "cricbuzz_id": "14693"
+              }
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "73a7611c-748d-4150-801d-23829859ccf6",
+                "name": "Abhay Negi",
+                "cricbuzz_id": "14128"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Tamil Nadu Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "6dcf294f-5c5e-452e-a095-53d5d1a4175a",
+                "name": "Lakshya Rajesh Raichandani",
+                "cricbuzz_id": "1464970"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "c60be2df-3efb-494a-a887-f137744d5702",
+                "name": "Sonu Yadav",
+                "cricbuzz_id": "11641"
+              },
+              "dismissal-text": "b Sonu Yadav",
+              "r": 5,
+              "b": 7,
+              "4s": 1,
+              "6s": 0,
+              "sr": 71.43
+            },
+            {
+              "batsman": {
+                "id": "080ef27d-d01c-4420-9c06-9123796e233a",
+                "name": "Yuvraj Chaudhary",
+                "cricbuzz_id": "14693"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c553c840-d84c-4a9f-a714-406ffe44f1e9",
+                "name": "Gurjapneet Singh",
+                "cricbuzz_id": "19807"
+              },
+              "catcher": {
+                "id": "9de78347-d95d-4b85-9acc-aaf57b95f65e",
+                "name": "Deepesh Devendran",
+                "cricbuzz_id": "1453151"
+              },
+              "dismissal-text": "c Deepesh Devendran b Gurjapneet Singh",
+              "r": 4,
+              "b": 6,
+              "4s": 1,
+              "6s": 0,
+              "sr": 66.67
+            },
+            {
+              "batsman": {
+                "id": "359efdc1-4213-4aa3-b846-7578b0c1ccd2",
+                "name": "Kunal Chandela",
+                "cricbuzz_id": "13111"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "9de78347-d95d-4b85-9acc-aaf57b95f65e",
+                "name": "Deepesh Devendran",
+                "cricbuzz_id": "1453151"
+              },
+              "catcher": {
+                "id": "c553c840-d84c-4a9f-a714-406ffe44f1e9",
+                "name": "Gurjapneet Singh",
+                "cricbuzz_id": "19807"
+              },
+              "dismissal-text": "c Gurjapneet Singh b Deepesh Devendran",
+              "r": 21,
+              "b": 36,
+              "4s": 1,
+              "6s": 1,
+              "sr": 58.33
+            },
+            {
+              "batsman": {
+                "id": "e82e724e-cea8-4837-8a0b-f69a111db197",
+                "name": "Vaibhav Kandpal",
+                "cricbuzz_id": "14593"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "702254aa-2764-4fe4-b28e-20336a0ab069",
+                "name": "Varun Chakaravarthy",
+                "cricbuzz_id": "12926"
+              },
+              "catcher": {
+                "id": "4e423219-1a5c-44e3-9e66-68ac97947ba7",
+                "name": "Narayan Jagadeesan",
+                "cricbuzz_id": "11675"
+              },
+              "dismissal-text": "c Narayan Jagadeesan b Varun Chakaravarthy",
+              "r": 45,
+              "b": 46,
+              "4s": 6,
+              "6s": 0,
+              "sr": 97.83
+            },
+            {
+              "batsman": {
+                "id": "ece8c93d-4144-43da-9a86-c649a42edba2",
+                "name": "Aanjaneya Suryavanshi",
+                "cricbuzz_id": "36146"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "7d6bbd6c-c5bb-4e1c-9374-aaa829e77611",
+                "name": "Ravisrinivasan Sai Kishore",
+                "cricbuzz_id": "11595"
+              },
+              "catcher": {
+                "id": "6576ce85-6aaa-48ce-afc6-69559f88f083",
+                "name": "Balasubramaniam Sachin",
+                "cricbuzz_id": "46559"
+              },
+              "dismissal-text": "c B Sachin b Sai Kishore",
+              "r": 20,
+              "b": 26,
+              "4s": 1,
+              "6s": 1,
+              "sr": 76.92
+            },
+            {
+              "batsman": {
+                "id": "5a00067d-a853-476d-9cac-44e2b7ad14a6",
+                "name": "Jagadeesha Suchith",
+                "cricbuzz_id": "10357"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c60be2df-3efb-494a-a887-f137744d5702",
+                "name": "Sonu Yadav",
+                "cricbuzz_id": "11641"
+              },
+              "catcher": {
+                "id": "6576ce85-6aaa-48ce-afc6-69559f88f083",
+                "name": "Balasubramaniam Sachin",
+                "cricbuzz_id": "46559"
+              },
+              "dismissal-text": "c B Sachin b Sonu Yadav",
+              "r": 74,
+              "b": 78,
+              "4s": 3,
+              "6s": 2,
+              "sr": 94.87
+            },
+            {
+              "batsman": {
+                "id": "4a16a3c6-69c1-45fd-9211-7877b3a2be55",
+                "name": "Saurabh Rawat",
+                "cricbuzz_id": "11836"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "9de78347-d95d-4b85-9acc-aaf57b95f65e",
+                "name": "Deepesh Devendran",
+                "cricbuzz_id": "1453151"
+              },
+              "catcher": {
+                "id": "4e423219-1a5c-44e3-9e66-68ac97947ba7",
+                "name": "Narayan Jagadeesan",
+                "cricbuzz_id": "11675"
+              },
+              "dismissal-text": "c Narayan Jagadeesan b Deepesh Devendran",
+              "r": 29,
+              "b": 40,
+              "4s": 1,
+              "6s": 1,
+              "sr": 72.5
+            },
+            {
+              "batsman": {
+                "id": "73a7611c-748d-4150-801d-23829859ccf6",
+                "name": "Abhay Negi",
+                "cricbuzz_id": "14128"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "7d6bbd6c-c5bb-4e1c-9374-aaa829e77611",
+                "name": "Ravisrinivasan Sai Kishore",
+                "cricbuzz_id": "11595"
+              },
+              "dismissal-text": "b Sai Kishore",
+              "r": 38,
+              "b": 33,
+              "4s": 5,
+              "6s": 0,
+              "sr": 115.15
+            },
+            {
+              "batsman": {
+                "id": "578cd3ab-fc80-44ac-8450-bd029c349ac1",
+                "name": "Anmol Shah",
+                "cricbuzz_id": "1485360"
+              },
+              "dismissal-text": "not out",
+              "r": 30,
+              "b": 18,
+              "4s": 4,
+              "6s": 0,
+              "sr": 166.67
+            },
+            {
+              "batsman": {
+                "id": "a44f30b5-77e9-4303-b99f-5dc9f3654340",
+                "name": "Janmejay Joshi",
+                "cricbuzz_id": "1463636"
+              },
+              "dismissal-text": "not out",
+              "r": 6,
+              "b": 10,
+              "4s": 0,
+              "6s": 0,
+              "sr": 60
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "c553c840-d84c-4a9f-a714-406ffe44f1e9",
+                "name": "Gurjapneet Singh",
+                "cricbuzz_id": "19807"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 36,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 4.5
+            },
+            {
+              "bowler": {
+                "id": "c60be2df-3efb-494a-a887-f137744d5702",
+                "name": "Sonu Yadav",
+                "cricbuzz_id": "11641"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 56,
+              "w": 2,
+              "nb": 0,
+              "wd": 2,
+              "eco": 6.2
+            },
+            {
+              "bowler": {
+                "id": "9de78347-d95d-4b85-9acc-aaf57b95f65e",
+                "name": "Deepesh Devendran",
+                "cricbuzz_id": "1453151"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 63,
+              "w": 2,
+              "nb": 0,
+              "wd": 3,
+              "eco": 7
+            },
+            {
+              "bowler": {
+                "id": "702254aa-2764-4fe4-b28e-20336a0ab069",
+                "name": "Varun Chakaravarthy",
+                "cricbuzz_id": "12926"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 51,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 5.1
+            },
+            {
+              "bowler": {
+                "id": "7d6bbd6c-c5bb-4e1c-9374-aaa829e77611",
+                "name": "Ravisrinivasan Sai Kishore",
+                "cricbuzz_id": "11595"
+              },
+              "o": 10,
+              "m": 1,
+              "r": 49,
+              "w": 2,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.9
+            },
+            {
+              "bowler": {
+                "id": "90531987-b834-4381-93a1-3c1b88b719b1",
+                "name": "Mohamed Ali",
+                "cricbuzz_id": "46247"
+              },
+              "o": 4,
+              "m": 0,
+              "r": 24,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 6
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "9de78347-d95d-4b85-9acc-aaf57b95f65e",
+                "name": "Deepesh Devendran",
+                "cricbuzz_id": "1453151"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "c553c840-d84c-4a9f-a714-406ffe44f1e9",
+                "name": "Gurjapneet Singh",
+                "cricbuzz_id": "19807"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "4e423219-1a5c-44e3-9e66-68ac97947ba7",
+                "name": "Narayan Jagadeesan",
+                "cricbuzz_id": "11675"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "6576ce85-6aaa-48ce-afc6-69559f88f083",
+                "name": "Balasubramaniam Sachin",
+                "cricbuzz_id": "46559"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 2,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "c60be2df-3efb-494a-a887-f137744d5702",
+                "name": "Sonu Yadav",
+                "cricbuzz_id": "11641"
+              }
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "7d6bbd6c-c5bb-4e1c-9374-aaa829e77611",
+                "name": "Ravisrinivasan Sai Kishore",
+                "cricbuzz_id": "11595"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Uttarakhand Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 11,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 13,
+      "queryTime": 26.1881,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

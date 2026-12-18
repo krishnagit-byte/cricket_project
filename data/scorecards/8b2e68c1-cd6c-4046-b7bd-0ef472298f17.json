@@ -1,0 +1,729 @@
+{
+  "collected_at": "2026-12-18T00:09:22+00:00",
+  "timestamp": 1797552562845,
+  "endpoint": "match_scorecard",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "id": "8b2e68c1-cd6c-4046-b7bd-0ef472298f17",
+      "name": "Himachal Pradesh vs Chandigarh, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Chandigarh won by 5 wkts",
+      "venue": "Gujarat College Ground, Ahmedabad",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T03:30:00",
+      "teams": [
+        "Himachal Pradesh",
+        "Chandigarh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chandigarh",
+          "shortname": "CDG",
+          "img": "https://g.cricapi.com/iapi/17-637897790786615930.png?w=48"
+        },
+        {
+          "name": "Himachal Pradesh",
+          "shortname": "HP",
+          "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 242,
+          "w": 10,
+          "o": 49,
+          "inning": "himachal pradesh Inning 1"
+        },
+        {
+          "r": 244,
+          "w": 5,
+          "o": 43,
+          "inning": "Himachal Pradesh,Chandigarh Inning 1"
+        }
+      ],
+      "tossWinner": "himachal pradesh",
+      "tossChoice": "bat",
+      "matchWinner": "Himachal Pradesh",
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "scorecard": [
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "3d2cd9e4-133d-44b9-ab1d-4dde3088551f",
+                "name": "Ankush Bains",
+                "cricbuzz_id": "9298"
+              },
+              "dismissal": "lbw",
+              "bowler": {
+                "id": "f9ed35d1-7da4-4015-bf08-84ab3b3252a2",
+                "name": "Chiragvir Dhindsa",
+                "cricbuzz_id": "1447545"
+              },
+              "dismissal-text": "lbw b Chiragvir Dhindsa",
+              "r": 24,
+              "b": 25,
+              "4s": 4,
+              "6s": 0,
+              "sr": 96
+            },
+            {
+              "batsman": {
+                "id": "06a8e1de-61e8-4741-8fa8-6021de2c5a24",
+                "name": "Shubham Arora",
+                "cricbuzz_id": "13526"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "ff14383a-05a3-4e68-ae60-2fc9c1a1433d",
+                "name": "Jagjit Singh",
+                "cricbuzz_id": "16514"
+              },
+              "dismissal-text": "b Jagjit Singh",
+              "r": 25,
+              "b": 25,
+              "4s": 2,
+              "6s": 1,
+              "sr": 100
+            },
+            {
+              "batsman": {
+                "id": "b369a25a-849c-4119-9f24-baf6a311894c",
+                "name": "Pukhraj Mann",
+                "cricbuzz_id": "24276"
+              },
+              "dismissal": "cb",
+              "bowler": {
+                "id": "2f97a742-8f6a-49e3-afcc-5ba990fae612",
+                "name": "Shivam Bhambri",
+                "cricbuzz_id": "12359"
+              },
+              "dismissal-text": "c and b Shivam Bhambri",
+              "r": 29,
+              "b": 40,
+              "4s": 2,
+              "6s": 0,
+              "sr": 72.5
+            },
+            {
+              "batsman": {
+                "id": "61b55fe0-0824-4b10-9190-f84cada40ace",
+                "name": "Ekant Sen",
+                "cricbuzz_id": "11401"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "c4f4e990-c7b8-4b85-aa07-179a0a8cd899",
+                "name": "Mandeep Singh",
+                "cricbuzz_id": "6319"
+              },
+              "catcher": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "dismissal-text": "c Akshit Rana b Mandeep singh",
+              "r": 1,
+              "b": 6,
+              "4s": 0,
+              "6s": 0,
+              "sr": 16.67
+            },
+            {
+              "batsman": {
+                "id": "9713a0a1-b885-4221-9812-23b0b73c6657",
+                "name": "Nehal Wadhera",
+                "cricbuzz_id": "13915"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "c4f4e990-c7b8-4b85-aa07-179a0a8cd899",
+                "name": "Mandeep Singh",
+                "cricbuzz_id": "6319"
+              },
+              "dismissal-text": "b Mandeep singh",
+              "r": 8,
+              "b": 11,
+              "4s": 1,
+              "6s": 0,
+              "sr": 72.73
+            },
+            {
+              "batsman": {
+                "id": "a887af00-ef83-411a-9a42-6758fb6fead6",
+                "name": "Akash Vasisht",
+                "cricbuzz_id": "10266"
+              },
+              "dismissal": "stumped",
+              "bowler": {
+                "id": "97b396fd-f88d-473c-a901-9436ef44e9f1",
+                "name": "Nishunk Birla",
+                "cricbuzz_id": "1432249"
+              },
+              "catcher": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "dismissal-text": "st Akshit Rana b Nishunk Birla",
+              "r": 66,
+              "b": 82,
+              "4s": 7,
+              "6s": 0,
+              "sr": 80.49
+            },
+            {
+              "batsman": {
+                "id": "47808edd-e1f3-4f9d-8612-454a26a75b2a",
+                "name": "Mukul Negi",
+                "cricbuzz_id": "51399"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "ff14383a-05a3-4e68-ae60-2fc9c1a1433d",
+                "name": "Jagjit Singh",
+                "cricbuzz_id": "16514"
+              },
+              "catcher": {
+                "id": "f9ed35d1-7da4-4015-bf08-84ab3b3252a2",
+                "name": "Chiragvir Dhindsa",
+                "cricbuzz_id": "1447545"
+              },
+              "dismissal-text": "c Chiragvir Dhindsa b Jagjit Singh",
+              "r": 15,
+              "b": 31,
+              "4s": 1,
+              "6s": 0,
+              "sr": 48.39
+            },
+            {
+              "batsman": {
+                "id": "09fb4fc4-6fa8-4b81-8603-f9631ed12fb3",
+                "name": "Aryaman Singh Dhaliwal",
+                "cricbuzz_id": "1447197"
+              },
+              "dismissal": "runout",
+              "bowler": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "catcher": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "dismissal-text": "run out (Akshit Rana)",
+              "r": 56,
+              "b": 51,
+              "4s": 2,
+              "6s": 3,
+              "sr": 109.8
+            },
+            {
+              "batsman": {
+                "id": "aa20ba9c-a30e-4c37-a849-e06fbb12d1e5",
+                "name": "Arpit Guleria",
+                "cricbuzz_id": "14383"
+              },
+              "dismissal": "stumped",
+              "bowler": {
+                "id": "97b396fd-f88d-473c-a901-9436ef44e9f1",
+                "name": "Nishunk Birla",
+                "cricbuzz_id": "1432249"
+              },
+              "catcher": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "dismissal-text": "st Akshit Rana b Nishunk Birla",
+              "r": 8,
+              "b": 9,
+              "4s": 2,
+              "6s": 0,
+              "sr": 88.89
+            },
+            {
+              "batsman": {
+                "id": "8664b7e4-09a7-4d61-9637-2aa5a7756807",
+                "name": "Vipin Sharma",
+                "cricbuzz_id": "1432969"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "97b396fd-f88d-473c-a901-9436ef44e9f1",
+                "name": "Nishunk Birla",
+                "cricbuzz_id": "1432249"
+              },
+              "catcher": {
+                "id": "c4f4e990-c7b8-4b85-aa07-179a0a8cd899",
+                "name": "Mandeep Singh",
+                "cricbuzz_id": "6319"
+              },
+              "dismissal-text": "c Mandeep singh b Nishunk Birla",
+              "r": 1,
+              "b": 5,
+              "4s": 0,
+              "6s": 0,
+              "sr": 20
+            },
+            {
+              "batsman": {
+                "id": "27b974bc-d54c-434f-9046-03ce099f18d6",
+                "name": "Rohit Kumar",
+                "cricbuzz_id": "1483131"
+              },
+              "dismissal-text": "not out",
+              "r": 4,
+              "b": 9,
+              "4s": 0,
+              "6s": 0,
+              "sr": 44.44
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "ff14383a-05a3-4e68-ae60-2fc9c1a1433d",
+                "name": "Jagjit Singh",
+                "cricbuzz_id": "16514"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 56,
+              "w": 2,
+              "nb": 0,
+              "wd": 1,
+              "eco": 5.6
+            },
+            {
+              "bowler": {
+                "id": "c4f4e990-c7b8-4b85-aa07-179a0a8cd899",
+                "name": "Mandeep Singh",
+                "cricbuzz_id": "6319"
+              },
+              "o": 9,
+              "m": 1,
+              "r": 44,
+              "w": 2,
+              "nb": 0,
+              "wd": 2,
+              "eco": 4.9
+            },
+            {
+              "bowler": {
+                "id": "f9ed35d1-7da4-4015-bf08-84ab3b3252a2",
+                "name": "Chiragvir Dhindsa",
+                "cricbuzz_id": "1447545"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 46,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.6
+            },
+            {
+              "bowler": {
+                "id": "b64ccf20-292a-4834-b3d7-9de55187f44a",
+                "name": "Raj Bawa",
+                "cricbuzz_id": "22601"
+              },
+              "o": 3,
+              "m": 0,
+              "r": 17,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.7
+            },
+            {
+              "bowler": {
+                "id": "2f97a742-8f6a-49e3-afcc-5ba990fae612",
+                "name": "Shivam Bhambri",
+                "cricbuzz_id": "12359"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 38,
+              "w": 1,
+              "nb": 0,
+              "wd": 1,
+              "eco": 4.8
+            },
+            {
+              "bowler": {
+                "id": "97b396fd-f88d-473c-a901-9436ef44e9f1",
+                "name": "Nishunk Birla",
+                "cricbuzz_id": "1432249"
+              },
+              "o": 9,
+              "m": 0,
+              "r": 40,
+              "w": 3,
+              "nb": 0,
+              "wd": 0,
+              "eco": 4.4
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "stumped": 2,
+              "runout": 1,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "f9ed35d1-7da4-4015-bf08-84ab3b3252a2",
+                "name": "Chiragvir Dhindsa",
+                "cricbuzz_id": "1447545"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 1,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "c4f4e990-c7b8-4b85-aa07-179a0a8cd899",
+                "name": "Mandeep Singh",
+                "cricbuzz_id": "6319"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 1,
+              "catcher": {
+                "id": "ff14383a-05a3-4e68-ae60-2fc9c1a1433d",
+                "name": "Jagjit Singh",
+                "cricbuzz_id": "16514"
+              }
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 1,
+              "lbw": 0,
+              "bowled": 0,
+              "catcher": {
+                "id": "2f97a742-8f6a-49e3-afcc-5ba990fae612",
+                "name": "Shivam Bhambri",
+                "cricbuzz_id": "12359"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "himachal pradesh Inning 1"
+        },
+        {
+          "batting": [
+            {
+              "batsman": {
+                "id": "375821ed-88eb-42be-87a7-ead0a4308529",
+                "name": "Manan Vohra",
+                "cricbuzz_id": "8358"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "09fb4fc4-6fa8-4b81-8603-f9631ed12fb3",
+                "name": "Aryaman Singh Dhaliwal",
+                "cricbuzz_id": "1447197"
+              },
+              "catcher": {
+                "id": "c7fb5e1d-2cd6-41a1-8488-db91fcc463aa",
+                "name": "Mridul Surroch",
+                "cricbuzz_id": "1448361"
+              },
+              "dismissal-text": "c (sub)Mridul Surroch b Aryaman Singh Dhaliwal",
+              "r": 90,
+              "b": 98,
+              "4s": 12,
+              "6s": 2,
+              "sr": 91.84
+            },
+            {
+              "batsman": {
+                "id": "cf7d00e6-4c12-4392-be06-2ac293e1c20c",
+                "name": "Arjun Azad",
+                "cricbuzz_id": "14688"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "27b974bc-d54c-434f-9046-03ce099f18d6",
+                "name": "Rohit Kumar",
+                "cricbuzz_id": "1483131"
+              },
+              "dismissal-text": "b Rohit Kumar",
+              "r": 5,
+              "b": 4,
+              "4s": 1,
+              "6s": 0,
+              "sr": 125
+            },
+            {
+              "batsman": {
+                "id": "2f97a742-8f6a-49e3-afcc-5ba990fae612",
+                "name": "Shivam Bhambri",
+                "cricbuzz_id": "12359"
+              },
+              "dismissal": "bowled",
+              "bowler": {
+                "id": "27b974bc-d54c-434f-9046-03ce099f18d6",
+                "name": "Rohit Kumar",
+                "cricbuzz_id": "1483131"
+              },
+              "dismissal-text": "b Rohit Kumar",
+              "r": 0,
+              "b": 2,
+              "4s": 0,
+              "6s": 0,
+              "sr": 0
+            },
+            {
+              "batsman": {
+                "id": "1eb693ff-04f1-4fec-a2ae-d325f33c0438",
+                "name": "Devang Kaushik",
+                "cricbuzz_id": "1483963"
+              },
+              "dismissal": "runout",
+              "bowler": {
+                "id": "c7fb5e1d-2cd6-41a1-8488-db91fcc463aa",
+                "name": "Mridul Surroch",
+                "cricbuzz_id": "1448361"
+              },
+              "catcher": {
+                "id": "c7fb5e1d-2cd6-41a1-8488-db91fcc463aa",
+                "name": "Mridul Surroch",
+                "cricbuzz_id": "1448361"
+              },
+              "dismissal-text": "run out ((sub)Mridul Surroch)",
+              "r": 51,
+              "b": 54,
+              "4s": 7,
+              "6s": 1,
+              "sr": 94.44
+            },
+            {
+              "batsman": {
+                "id": "b64ccf20-292a-4834-b3d7-9de55187f44a",
+                "name": "Raj Bawa",
+                "cricbuzz_id": "22601"
+              },
+              "dismissal-text": "not out",
+              "r": 36,
+              "b": 49,
+              "4s": 2,
+              "6s": 1,
+              "sr": 73.47
+            },
+            {
+              "batsman": {
+                "id": "91e927b7-b099-4b93-9039-6a3e4970a623",
+                "name": "Akshit Rana",
+                "cricbuzz_id": "32875"
+              },
+              "dismissal": "catch",
+              "bowler": {
+                "id": "27b974bc-d54c-434f-9046-03ce099f18d6",
+                "name": "Rohit Kumar",
+                "cricbuzz_id": "1483131"
+              },
+              "catcher": {
+                "id": "09fb4fc4-6fa8-4b81-8603-f9631ed12fb3",
+                "name": "Aryaman Singh Dhaliwal",
+                "cricbuzz_id": "1447197"
+              },
+              "dismissal-text": "c Aryaman Singh Dhaliwal b Rohit Kumar",
+              "r": 7,
+              "b": 10,
+              "4s": 1,
+              "6s": 0,
+              "sr": 70
+            },
+            {
+              "batsman": {
+                "id": "944a5d8e-0424-4892-98c1-fa3c3c9a0e34",
+                "name": "Sanyam Saini",
+                "cricbuzz_id": "1466237"
+              },
+              "dismissal-text": "not out",
+              "r": 45,
+              "b": 41,
+              "4s": 1,
+              "6s": 3,
+              "sr": 109.76
+            }
+          ],
+          "bowling": [
+            {
+              "bowler": {
+                "id": "8664b7e4-09a7-4d61-9637-2aa5a7756807",
+                "name": "Vipin Sharma",
+                "cricbuzz_id": "1432969"
+              },
+              "o": 6,
+              "m": 0,
+              "r": 43,
+              "w": 0,
+              "nb": 0,
+              "wd": 1,
+              "eco": 7.2
+            },
+            {
+              "bowler": {
+                "id": "27b974bc-d54c-434f-9046-03ce099f18d6",
+                "name": "Rohit Kumar",
+                "cricbuzz_id": "1483131"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 37,
+              "w": 3,
+              "nb": 0,
+              "wd": 4,
+              "eco": 5.3
+            },
+            {
+              "bowler": {
+                "id": "aa20ba9c-a30e-4c37-a849-e06fbb12d1e5",
+                "name": "Arpit Guleria",
+                "cricbuzz_id": "14383"
+              },
+              "o": 5,
+              "m": 0,
+              "r": 34,
+              "w": 0,
+              "nb": 0,
+              "wd": 1,
+              "eco": 6.8
+            },
+            {
+              "bowler": {
+                "id": "47808edd-e1f3-4f9d-8612-454a26a75b2a",
+                "name": "Mukul Negi",
+                "cricbuzz_id": "51399"
+              },
+              "o": 10,
+              "m": 0,
+              "r": 37,
+              "w": 0,
+              "nb": 0,
+              "wd": 0,
+              "eco": 3.7
+            },
+            {
+              "bowler": {
+                "id": "09fb4fc4-6fa8-4b81-8603-f9631ed12fb3",
+                "name": "Aryaman Singh Dhaliwal",
+                "cricbuzz_id": "1447197"
+              },
+              "o": 7,
+              "m": 0,
+              "r": 39,
+              "w": 1,
+              "nb": 0,
+              "wd": 0,
+              "eco": 5.6
+            },
+            {
+              "bowler": {
+                "id": "a887af00-ef83-411a-9a42-6758fb6fead6",
+                "name": "Akash Vasisht",
+                "cricbuzz_id": "10266"
+              },
+              "o": 8,
+              "m": 0,
+              "r": 51,
+              "w": 0,
+              "nb": 0,
+              "wd": 1,
+              "eco": 6.4
+            }
+          ],
+          "catching": [
+            {
+              "catcher": {
+                "id": "c7fb5e1d-2cd6-41a1-8488-db91fcc463aa",
+                "name": "Mridul Surroch",
+                "cricbuzz_id": "1448361"
+              },
+              "stumped": 0,
+              "runout": 1,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "catcher": {
+                "id": "09fb4fc4-6fa8-4b81-8603-f9631ed12fb3",
+                "name": "Aryaman Singh Dhaliwal",
+                "cricbuzz_id": "1447197"
+              },
+              "stumped": 0,
+              "runout": 0,
+              "catch": 1,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 0
+            },
+            {
+              "stumped": 0,
+              "runout": 0,
+              "catch": 0,
+              "cb": 0,
+              "lbw": 0,
+              "bowled": 2,
+              "catcher": {
+                "id": "27b974bc-d54c-434f-9046-03ce099f18d6",
+                "name": "Rohit Kumar",
+                "cricbuzz_id": "1483131"
+              }
+            }
+          ],
+          "extras": {},
+          "totals": {},
+          "inning": "Himachal Pradesh,Chandigarh Inning 1"
+        }
+      ],
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    "status": "success",
+    "info": {
+      "hitsToday": 21,
+      "hitsUsed": 10,
+      "hitsLimit": 100,
+      "credits": 0,
+      "server": 12,
+      "queryTime": 22.8847,
+      "s": 0,
+      "cache": 0
+    }
+  }
+}

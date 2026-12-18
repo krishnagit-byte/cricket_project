@@ -1,0 +1,51 @@
+match_id,collected_at,innings_no,innings_label,runs,wickets,overs,innings_finished,balls,batting_team
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2026-12-17T00:09:02+00:00,1,bhutan Inning 1,104,10,19.4,True,118,Bhutan
+3505b936-b928-469b-a045-92a556024068,2026-12-17T00:09:02+00:00,2,Assam Inning 1,321,6,49.1,True,295,Assam
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2026-12-17T00:09:02+00:00,1,uttar pradesh Inning 1,171,10,40.2,True,242,Uttar Pradesh
+e3002e14-010e-4321-98d5-1fa9f409f7c6,2026-12-17T00:09:02+00:00,2,"Uttar Pradesh,Kerala Inning 1",175,8,49.3,True,297,Kerala
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2026-12-17T00:09:02+00:00,1,Tripura Inning 1,313,6,50.0,True,300,Tripura
+3eec9cbc-1130-4702-ad05-472ab1cc71d2,2026-12-17T00:09:02+00:00,2,Puducherry Inning 1,318,5,43.1,True,259,Puducherry
+eb4c043c-0b03-4556-b755-eda29539ecc5,2026-12-17T00:09:02+00:00,1,Bengal Inning 1,355,7,50.0,True,300,Bengal
+eb4c043c-0b03-4556-b755-eda29539ecc5,2026-12-17T00:09:02+00:00,2,Karnataka Inning 1,348,8,49.0,True,294,Karnataka
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2026-12-17T00:09:02+00:00,1,maharashtra Inning 1,338,6,50.0,True,300,Maharashtra
+3fbdef75-bfb0-4deb-8040-43aeb7d6df53,2026-12-17T00:09:02+00:00,2,"Maharashtra,Rajasthan Inning 1",257,10,48.4,True,292,Rajasthan
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2026-12-17T00:09:02+00:00,2,"Goa,Chhattisgarh Inning 1",220,10,49.2,True,296,Goa
+3505b936-b928-469b-a045-92a556024068,2026-12-17T00:09:02+00:00,1,Odisha Inning 1,317,6,50.0,True,300,Odisha
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2026-12-17T00:09:02+00:00,1,himachal pradesh Inning 1,242,10,49.0,True,294,Himachal Pradesh
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2026-12-17T00:09:02+00:00,1,Jharkhand Inning 1,284,6,50.0,True,300,Jharkhand
+9440a994-f4f9-4b71-9e7b-03ce7d5d179c,2026-12-17T00:09:02+00:00,2,Saurashtra Inning 1,289,5,47.2,True,284,Saurashtra
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2026-12-17T00:09:02+00:00,1,Gujarat Inning 1,414,6,50.0,True,300,Gujarat
+9b64f49d-a2bd-44bd-9066-c3dada58a7ad,2026-12-17T00:09:02+00:00,2,Jammu and Kashmir Inning 1,290,10,46.5,True,281,Jammu and Kashmir
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2026-12-17T00:09:02+00:00,1,Hyderabad Inning 1,283,10,50.0,True,300,Hyderabad
+e3b7108b-ba09-4b1b-879a-68ee5365c2fc,2026-12-17T00:09:02+00:00,2,Haryana Inning 1,279,8,50.0,True,300,Haryana
+3c284155-d42a-4387-a46f-cf29fb24ee24,2026-12-17T00:09:02+00:00,1,Madhya Pradesh Inning 1,259,8,50.0,True,300,Madhya Pradesh
+3c284155-d42a-4387-a46f-cf29fb24ee24,2026-12-17T00:09:02+00:00,2,Andhra Inning 1,263,6,49.3,True,297,Andhra
+84ede10e-a5b7-4705-826c-230db6988f63,2026-12-17T00:09:02+00:00,1,Tamil Nadu Inning 1,422,6,50.0,True,300,Tamil Nadu
+84ede10e-a5b7-4705-826c-230db6988f63,2026-12-17T00:09:02+00:00,2,Bihar Inning 1,418,8,50.0,True,300,Bihar
+8b2e68c1-cd6c-4046-b7bd-0ef472298f17,2026-12-17T00:09:02+00:00,2,"Himachal Pradesh,Chandigarh Inning 1",244,5,43.0,True,258,Chandigarh
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2026-12-17T00:09:02+00:00,2,Punjab Inning 1,329,5,48.4,True,292,Punjab
+4babb803-b1fa-4b92-b2bf-6907c91a800c,2026-12-17T00:09:02+00:00,1,chhattisgarh Inning 1,247,10,47.3,True,285,Chhattisgarh
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2026-12-17T00:09:02+00:00,2,Jharkhand Inning 1,194,4,38.3,True,231,Jharkhand
+05cd8e37-2d0e-4544-a9b5-222fa7d902a1,2026-12-17T00:09:02+00:00,1,Delhi Inning 1,325,9,50.0,True,300,Delhi
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2026-12-17T00:09:02+00:00,1,Bahrain Inning 1,182,3,20.0,True,120,Bahrain
+7cfcdc62-401d-461c-bf5a-064a8544dd34,2026-12-17T00:09:02+00:00,2,Maldives Inning 1,166,10,19.4,True,118,Maldives
+8c216e3d-591f-4320-a462-7286529bb982,2026-12-17T00:09:02+00:00,1,bahrain Inning 1,168,4,20.0,True,120,Bahrain
+8c216e3d-591f-4320-a462-7286529bb982,2026-12-17T00:09:02+00:00,2,"Bhutan,Bahrain Inning 1",125,7,20.0,True,120,Bhutan
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2026-12-17T00:09:02+00:00,1,Maldives Inning 1,177,7,20.0,True,120,Maldives
+77bdcdaa-a536-4573-bd46-b2c57b42140a,2026-12-17T00:09:02+00:00,2,Bhutan Inning 1,153,10,19.2,True,116,Bhutan
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2026-12-17T00:09:02+00:00,1,Hyderabad Inning 1,358,7,50.0,True,300,Hyderabad
+9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f,2026-12-17T00:09:02+00:00,2,Services Inning 1,210,10,49.0,True,294,Services
+74e03302-46a4-4ab3-9142-b2743d8d429b,2026-12-17T00:09:02+00:00,1,Saurashtra Inning 1,286,9,50.0,True,300,Saurashtra
+74e03302-46a4-4ab3-9142-b2743d8d429b,2026-12-17T00:09:02+00:00,2,Gujarat Inning 1,290,7,44.1,True,265,Gujarat
+7433f788-5153-4248-a7ec-ecf3ad91ab3b,2026-12-17T00:09:02+00:00,2,"Bahrain,Bhutan Inning 1",108,7,19.1,True,115,Bahrain
+c01bee15-ee17-456a-bf86-f90fccff1422,2026-12-17T00:09:02+00:00,2,Mumbai Inning 1,211,3,28.2,True,170,Mumbai
+c01bee15-ee17-456a-bf86-f90fccff1422,2026-12-17T00:09:02+00:00,1,Jammu and Kashmir Inning 1,209,10,46.3,True,279,Jammu and Kashmir
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2026-12-17T00:09:02+00:00,2,Andhra Inning 1,285,4,48.0,True,288,Andhra
+5d5a26c9-f58f-4c06-8958-f53bf352cd4b,2026-12-17T00:09:02+00:00,1,Railways Inning 1,282,8,50.0,True,300,Railways
+5d8d5205-1f13-4586-8845-c1104224a735,2026-12-17T00:09:02+00:00,2,Uttarakhand Inning 1,290,8,50.0,True,300,Uttarakhand
+5d8d5205-1f13-4586-8845-c1104224a735,2026-12-17T00:09:02+00:00,1,Tamil Nadu Inning 1,332,7,50.0,True,300,Tamil Nadu
+8ba315ad-7ff4-4a17-9386-c00f5e82508b,2026-12-17T00:09:02+00:00,1,Haryana Inning 1,192,10,42.5,True,257,Haryana
+482332c2-749c-4cd8-95fe-5f0347de53fb,2026-12-17T00:09:02+00:00,1,Vidarbha Inning 1,277,9,50.0,True,300,Vidarbha
+666076e8-b6a8-4993-948d-f441a889b177,2026-12-17T00:09:02+00:00,2,Baroda Inning 1,186,4,23.3,True,141,Baroda
+666076e8-b6a8-4993-948d-f441a889b177,2026-12-17T00:09:02+00:00,1,Bihar Inning 1,183,10,40.3,True,243,Bihar
+482332c2-749c-4cd8-95fe-5f0347de53fb,2026-12-17T00:09:02+00:00,2,Madhya Pradesh Inning 1,200,10,42.0,True,252,Madhya Pradesh
