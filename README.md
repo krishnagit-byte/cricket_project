@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-======
->>>>>>> 91feba4f7a25632c17d404af70c490dbfb6f4aef
 
 # Cricket Data Pipeline
 
