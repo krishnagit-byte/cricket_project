@@ -67,3 +67,5 @@ https://www.freecodecamp.org/news/using-sqlite-databases-with-python/
 https://dev.to/moubarakmohame4/building-an-etl-pipeline-with-python-using-coingecko-api-7oc
 
 https://towardsdatascience.com/building-etl-pipelines-for-beginners-17c3492d29d2
+
+https://claude.ai/share/49471ad5-81d8-4bee-9eb9-80f3a836c189
